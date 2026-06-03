@@ -1,0 +1,5937 @@
+{
+  "1": {
+    "page_number": 1,
+    "heading": "DIAGNOSIS:",
+    "body_markdown": "DIAGNOSIS:\n\n1) ACUTE GASTROENTERITIS WITH DEHYDRATION\n2) URINARY TRACT INFECTION\n\nHISTORY: C/O Multiple episodes of loose stools, 2-3 episodes of vomiting, fatigue since 3 days and fever since yesterday.\nInitially she was treated at local clinic.\n\nPAST HISTORY: K/C/O Thyroid disorder on treatment.\n\nPHYSICAL EXAMINATION:\n\nPR-89/min, BP-130/80 mmHg, RR-20/min, SPO2-98% at room air.\nCNS-Conscious Oriented\nCVS-S1S2(+)\nRS-B/L NVBS(+)\nPA-Soft, non tender\n\nINVESTIGATIONS:\n\nReports Enclosed\n\nCOURSE IN THE HOSPITAL:\n\nPatient presented to us with above mentioned complaints. After evaluation, she was admitted to ward. Initial investigations showed normal CBC. Serum creatinine (1.65mg/dl) done was elevated. Serum electrolytes done showed low serum sodium(128.00mmol/L). Urine routine done showed ketoneBodies(+), 10-12/hpf of pus cells, 15-20/hpf of epithelial cells with presence of bactreia hence urine culture and sensitivity sent- report awaited. She was treated with IV fluids,",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "2": {
+    "page_number": 2,
+    "heading": null,
+    "body_markdown": "IV antibiotics, IV PPI's, IV antiemetics and other supportive measures. USG abdomen and pelvis done showed Grade-I fatty liver changes and mildly edematous part of ascending colon upto the hepatic flexure- could represent colitis. Repeat Serum Creatinine(1.17mg/dl) done was normal. TSH and Free T4 done were normal. Stool routine done showed 2-3/hpf of red blood cells, plenty/hpf of pus cells. Patient was adviced to stay back for further management but attenders not willing to the same, hence being discharged at request with following advice.\n\n**CONDITION AT DISCHARGE:**\n\nHemodynamically stable\n\n**ADVICE ON DISCHARGE:**\n\n**FOLLOW-UP INSTRUCTIONS:**\n\nUrine culture and sensitivity sent- report awaited.\nReview immediately in case of fever, loose stools, vomiting, fatigue.\nReview on 09.03.2026. CBC",
+    "tables": [
+      {
+        "caption": null,
+        "columns": [
+          "No.",
+          "Medication Name",
+          "Dosage",
+          "Frequency",
+          "Duration"
+        ],
+        "rows": [
+          [
+            "1",
+            "TAB. RACIPER",
+            "40MG",
+            "1-0-0",
+            "7 DAYS (BEFORE FOOD)"
+          ],
+          [
+            "2",
+            "TAB. EMESET",
+            "4MG",
+            "1-1-1",
+            "3 DAYS"
+          ],
+          [
+            "3",
+            "TAB. OFLOX TZ",
+            "",
+            "1-0-1",
+            "5 DAYS"
+          ],
+          [
+            "4",
+            "TAB M STRONG",
+            "",
+            "1-0-0",
+            "15 DAYS"
+          ],
+          [
+            "5",
+            "TAB. ZEDOTT",
+            "",
+            "1-1-1",
+            "3 DAYS"
+          ],
+          [
+            "6",
+            "TAB. ENTR(",
+            "",
+            "1-0-1",
+            "3 DAYS"
+          ],
+          [
+            "7",
+            "TAB. MEFTAL SPAS",
+            "",
+            "1 TAB SOS",
+            "4 TABLETS"
+          ],
+          [
+            "8",
+            "TAB. LOPIRAMIDE",
+            "2MG",
+            "1-0-1",
+            "5 DAYS"
+          ]
+        ],
+        "markdown": "| No. | Medication Name | Dosage | Frequency | Duration |\n|---|---|---|---|---|\n| 1 | TAB. RACIPER | 40MG | 1-0-0 | 7 DAYS (BEFORE FOOD) |\n| 2 | TAB. EMESET | 4MG | 1-1-1 | 3 DAYS |\n| 3 | TAB. OFLOX TZ |  | 1-0-1 | 5 DAYS |\n| 4 | TAB M STRONG |  | 1-0-0 | 15 DAYS |\n| 5 | TAB. ZEDOTT |  | 1-1-1 | 3 DAYS |\n| 6 | TAB. ENTR( |  | 1-0-1 | 3 DAYS |\n| 7 | TAB. MEFTAL SPAS |  | 1 TAB SOS | 4 TABLETS |\n| 8 | TAB. LOPIRAMIDE | 2MG | 1-0-1 | 5 DAYS |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "3": {
+    "page_number": 3,
+    "heading": "ER OBSERVATION CHART(1)",
+    "body_markdown": "MRN: _\n\nER [checked] OP [ ]\n\nDiagnosis:\n- DKA\n\nTriage Category\nRed [ ] Yellow [checked] Green [ ]\n\nMLC No-\n\nTime of arrival\nER Doctor: Time of response 6:14pm\nTime of response 6:14pm\n\nVITAL PARAMETERS\n\nTime: 6:14pm\nPulse: 116 b/m\nBP: 87/50\nTemp: 98°F\nSaO2 on air: 96%\nGCS: 15/15\n\nTime: 6:14pm\nSaO2 Oxygen:\nRR: 22 b/m\nUrine output (ml/hr):\nBlood Glucose: 443 mg/dl\nPain score: 4/10\n\nPain scale: 4/10\n\nProcedures:\n-> IV Cannulation done in left hand 20g\n\nNote: If score is > 2 please speak to consultant\n\nInvestigations: (Lab, Radiology, Pathology, others)\nCBG, C/S, SE\nABG, urine [D] Repeat\nECG\n\nTime (patient/sample) sent: Sent to lab\nTime (patient/report) received: Report Received\n\nReferred To:\nSpecialty:\nSpecialty:\nSpecialty:\nSpecialty: Dr. Consultant\n\nother orders:",
+    "tables": [
+      {
+        "caption": "VITAL PARAMETERS",
+        "columns": [
+          "Parameter",
+          "Value",
+          "",
+          "",
+          "Parameter",
+          "Value",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "Time",
+            "6:14pm",
+            "",
+            "",
+            "Time",
+            "6:14pm",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Pulse",
+            "116 b/m",
+            "",
+            "",
+            "SaO2 Oxygen",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "BP",
+            "87/50",
+            "",
+            "",
+            "RR",
+            "22 b/m",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Temp",
+            "98°F",
+            "",
+            "",
+            "Urine output (ml/hr)",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "SaO2 on air",
+            "96%",
+            "",
+            "",
+            "Blood Glucose",
+            "443 mg/dl",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "GCS",
+            "15/15",
+            "",
+            "",
+            "Pain score",
+            "4/10",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| Parameter | Value |  |  | Parameter | Value |  |  |  |  |\n|---|---|---|---|---|---|---|---|---|---|\n| Time | 6:14pm |  |  | Time | 6:14pm |  |  |  |  |\n| Pulse | 116 b/m |  |  | SaO2 Oxygen |  |  |  |  |  |\n| BP | 87/50 |  |  | RR | 22 b/m |  |  |  |  |\n| Temp | 98°F |  |  | Urine output (ml/hr) |  |  |  |  |  |\n| SaO2 on air | 96% |  |  | Blood Glucose | 443 mg/dl |  |  |  |  |\n| GCS | 15/15 |  |  | Pain score | 4/10 |  |  |  |  |"
+      },
+      {
+        "caption": "Investigations",
+        "columns": [
+          "Investigations",
+          "Time (patient/sample) sent",
+          "Time (patient/report) received",
+          "Referred To"
+        ],
+        "rows": [
+          [
+            "CBG, C/S, SE",
+            "",
+            "",
+            "Specialty:"
+          ],
+          [
+            "ABG, urine [D] Repeat",
+            "Sent to lab",
+            "Report Received",
+            "Specialty:"
+          ],
+          [
+            "ECG",
+            "",
+            "",
+            "Specialty:"
+          ],
+          [
+            "",
+            "",
+            "",
+            "Specialty: Dr. Consultant"
+          ]
+        ],
+        "markdown": "| Investigations | Time (patient/sample) sent | Time (patient/report) received | Referred To |\n|---|---|---|---|\n| CBG, C/S, SE |  |  | Specialty: |\n| ABG, urine [D] Repeat | Sent to lab | Report Received | Specialty: |\n| ECG |  |  | Specialty: |\n|  |  |  | Specialty: Dr. Consultant |"
+      }
+    ],
+    "images": [
+      {
+        "bbox_xyxy": [
+          640,
+          690,
+          990,
+          820
+        ],
+        "kind": "",
+        "description": "Pain scale diagram with six faces showing increasing pain levels from 0 (no hurt) to 10 (hurts worst), with a numeric scale from 0-10 below."
+      }
+    ],
+    "extraction_error": null
+  },
+  "4": {
+    "page_number": 4,
+    "heading": "ER OBSERVATION CHART(2)",
+    "body_markdown": "Medication Administration\n\nPatient advised admission to ward/ICU",
+    "tables": [
+      {
+        "caption": null,
+        "columns": [
+          "IV Infusion",
+          "Doctor Sign",
+          "Amt",
+          "Rate",
+          "Verified by",
+          "Administered by",
+          "Start Time",
+          "End Time"
+        ],
+        "rows": [
+          [
+            "INF NS",
+            "",
+            "2 g Bolus",
+            "",
+            "",
+            "",
+            "6:14 PM",
+            "9:00 PM"
+          ]
+        ],
+        "markdown": "| IV Infusion | Doctor Sign | Amt | Rate | Verified by | Administered by | Start Time | End Time |\n|---|---|---|---|---|---|---|---|\n| INF NS |  | 2 g Bolus |  |  |  | 6:14 PM | 9:00 PM |"
+      },
+      {
+        "caption": "Medication Administration",
+        "columns": [
+          "Name of drug/ strength",
+          "Dosage & Route",
+          "Sign of Doctor",
+          "Time",
+          "Verified by",
+          "Administered by",
+          "Time"
+        ],
+        "rows": [
+          [
+            "INJ PAN",
+            "40mg IV",
+            "",
+            "6:14 PM",
+            "",
+            "",
+            "6:14 PM"
+          ],
+          [
+            "INJ EMSET",
+            "4mg IV",
+            "",
+            "6:14 PM",
+            "",
+            "",
+            "6:14 PM"
+          ]
+        ],
+        "markdown": "| Name of drug/ strength | Dosage & Route | Sign of Doctor | Time | Verified by | Administered by | Time |\n|---|---|---|---|---|---|---|\n| INJ PAN | 40mg IV |  | 6:14 PM |  |  | 6:14 PM |\n| INJ EMSET | 4mg IV |  | 6:14 PM |  |  | 6:14 PM |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "5": {
+    "page_number": 5,
+    "heading": "INVESTIGATION CHECKLIST",
+    "body_markdown": "1/3/26\n7 AM\nCBC\nS. Creat\nInform",
+    "tables": [
+      {
+        "caption": "INVESTIGATION CHECKLIST",
+        "columns": [
+          "Date",
+          "Time",
+          "Investigation Name",
+          "Remarks",
+          "Staff Name"
+        ],
+        "rows": [
+          [
+            "1/3/26",
+            "7 AM",
+            "CBC",
+            "Inform",
+            ""
+          ],
+          [
+            "",
+            "",
+            "S. Creat",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| Date | Time | Investigation Name | Remarks | Staff Name |\n|---|---|---|---|---|\n| 1/3/26 | 7 AM | CBC | Inform | |\n|  |  | S. Creat |  | |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "6": {
+    "page_number": 6,
+    "heading": "INVESTIGATIONS (1)",
+    "body_markdown": "",
+    "tables": [
+      {
+        "caption": null,
+        "columns": [
+          "TIME",
+          "28/2/26",
+          "1/3/26",
+          "",
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "Hb",
+            "10.4 gm/dl",
+            "10.7 gm/dl",
+            "",
+            "",
+            ""
+          ],
+          [
+            "TLC",
+            "7820 cells/cu",
+            "11560 cells/cumm",
+            "",
+            "",
+            ""
+          ],
+          [
+            "DLC",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "PLAT",
+            "1.28 lakhs",
+            "1.60 lakhs/cumm",
+            "",
+            "",
+            ""
+          ],
+          [
+            "ESR",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "DATE",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "PROTIEN",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "SUGAR",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "KETONES/ CAST/CRYSTAL",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "RBC",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "WBC",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "STOOL",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "DATE",
+          "28/2/26",
+          "1/3/26",
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "RBS",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "FBS",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "PPBS",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "UREA",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "CREATININE",
+            "1.03 mg/dl",
+            "1.04 mg/dl",
+            "",
+            ""
+          ],
+          [
+            "SODIUM",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "POTASSIUM",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "DATE",
+          "T.Bil",
+          "D.Bil",
+          "AST",
+          "ALT",
+          "AI.P.",
+          "T.P.",
+          "ALB",
+          "GLD",
+          "BT",
+          "CT",
+          "PT",
+          "APTT"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "DATE",
+          "Sputum AFB",
+          "Mantoux",
+          "QBC MP",
+          "Lepto",
+          "Widal",
+          "HIV",
+          "HAV",
+          "HBV",
+          "HCV"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "7": {
+    "page_number": 7,
+    "heading": "NURSING DOCUMENTATION",
+    "body_markdown": "(From....8 pm.....to.....8 pm...)\nDate: 27/2/20\n\n8 pm -> Patient Hand over taken from evening duty Staff to night duty Staff.\n-> Patient Bed Rounds done\n-> Patient Conscious and oriented\n-> Patient IV cannula present.\n-> Patient Foley's catheter present.\n-> Patient DNS 100ml 1 hr on flow.\n-> Patient 2nd hourly GRBS monitoring present\n-> Patient vital Signs monitored\nTemp :- 98°F\nBp :- 110/84 mmHg\nHR :- 85 b/min\nRR :- 23 b/min\nSpO2 :- 98%\n\n9 pm -> Patient CT KUB plain, Foley's catheter clamped as per Dr. advice\n-> Patient orally soft diet taken\n\n10 pm -> Patient had one episode of chills and Tachycardia, Tachypnea\nInformed to Dr. and advice\nInj - Tramadol 2ml + 3 ml NS = 5 ml\n5ml IV as per advice given",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "8": {
+    "page_number": 8,
+    "heading": "NURSING DOCUMENTATION",
+    "body_markdown": "(From 8pm to 8am)\nDate: 27/2/20\n\n11pm -> Patient CT KUB cancelled due to Night duty time due to patient's condition's\n\n12pm -> Patient had a fever spike Temp: 103°F\nInformed to Dr. Rama mam and advice Inj - PCT 1gm asper advice given\n\n1am -> Patient has settled\n\n3am -> Patient had a Good Sleep.\n\n5am -> Patient Bed bath given, Bed making done, comfortable position given.\n-> Patient bowel opened.\n\n@6am Patient IV medication\nInj - Ensel 1mg, Inj - PAN 40mg,\nInj - Meropenem 1gm, Inj - HappyNerve plus given\n\n@7am Patient GRBS checked and recorded in chart.\n\n@8am Patient Hand over given to Morning duty staff",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "9": {
+    "page_number": 9,
+    "heading": "NURSING DOCUMENTATION",
+    "body_markdown": "(From.......8 Am.......to...2 pm...)\nDate: 28/2/20\n\n=> patient charge hand over\ntaken from Night duty\nStaff no moniter duty\nStaff\n\n=> patient slide roundly is\nDone\n\n=> patient vital signs check\nand recorded\nBp - 120/80 mmHg\nSpO2 - 98%\nHR - 65 b/m\nRR - 20 b/m\n\n=> patient IV Cannula prn\n=> patient Flucatey prn\n=> patient I/O monitor\n=> patient comfortable\nposition\n\n=> patient CT scan is Done\nfile is Done\n\n=> patient IVF running 160ml\nper hour ongoing\n\n=> patient seen by Dr\nChewan sig Aad 70\nShift to word.\n\n=> patient",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "10": {
+    "page_number": 10,
+    "heading": "NURSING DOCUMENTATION",
+    "body_markdown": "(From 8 am to 2 pm)\nDate: 28/2/20\n\n1 AM => Patient Seen By Dr Sin Aelw\n=> To 'CBC' in Emergency Tm\n=> Patient Shif to ward\nwound opening\n=> Patient Seen By Dr\nSin Aelw to\nC.S.T. (CT KUD report)\n=> Patient Shif to ward due\n=> Patient Rf- Lantus 10 units\ngiven\n=> Patient IV medication\ngiven as per day chart\n=> Patient all report hand\nover given to ward staff\n=> Patient YABS is cleared\nand ward stay\n2 PM => pt charge hand over given\nto SREE staff to ward\nstaff",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "11": {
+    "page_number": 11,
+    "heading": "BED SORES",
+    "body_markdown": "26/2/26\n@ 8pm\nto 8AM\n\n—No bed\nSore—\n\nPULSES + -\n\nPouyanka\n(021)\n\nBed sores stage\n\nStage 1. :Redness of the skin (upper\nStage 2. : Formation of blisters / Below surface of skin\nStage 3. : Damage to skin (second layer of skin into the fat issue\nStage 4. : Tissue Loss (Effect muscle & ligaments)",
+    "tables": [],
+    "images": [
+      {
+        "bbox_xyxy": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "kind": "diagram",
+        "description": "Printed body diagram showing anterior and posterior views of a human figure for marking bed sore locations."
+      }
+    ],
+    "extraction_error": null
+  },
+  "12": {
+    "page_number": 12,
+    "heading": "BED SORES",
+    "body_markdown": "27/2/20\n@ 8am\nto\n2pm\n\nno bed sores\n\nPULSES + -\n\nBed sores stage\n\nStage 1. :Redness of the skin (upper\nStage 2. : Formation of blisters / Below surface of skin\nStage 3. : Damage to skin (second layer of skin into the fat issue\nStage 4. : Tissue Loss (Effect muscle & ligaments)",
+    "tables": [],
+    "images": [
+      {
+        "bbox_xyxy": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "kind": "diagram",
+        "description": "Two human body outline diagrams (anterior and posterior views) used for marking bed sore locations, with handwritten annotations indicating no bed sores present."
+      }
+    ],
+    "extraction_error": null
+  },
+  "13": {
+    "page_number": 13,
+    "heading": "BED SORES",
+    "body_markdown": "27/12/26\n2pm 8pm\n\nNo pressure\nsore\n\nAsma\n0327\n\nPULSES + -\n\nBed sores stage\n\nStage 1. :Redness of the skin (upper\nStage 2. : Formation of blisters / Below surface of skin\nStage 3. : Damage to skin (second layer of skin into the fat issue\nStage 4. : Tissue Loss (Effect muscle & ligaments)",
+    "tables": [],
+    "images": [
+      {
+        "bbox_xyxy": [
+          50,
+          130,
+          480,
+          850
+        ],
+        "kind": "diagram",
+        "description": "Anterior and posterior human body outline diagrams used for marking locations of bed sores, with no marks indicating no pressure sores present."
+      }
+    ],
+    "extraction_error": null
+  },
+  "14": {
+    "page_number": 14,
+    "heading": "BED SORES",
+    "body_markdown": "28/2/26\n@ 8am\n2pm\n\nNo bed sores\n\nPULSES + -\n\nBed sores stage\n\nStage 1. :Redness of the skin (upper\nStage 2. : Formation of blisters / Below surface of skin\nStage 3. : Damage to skin (second layer of skin into the fat issue\nStage 4. : Tissue Loss (Effect muscle & ligaments)",
+    "tables": [],
+    "images": [
+      {
+        "bbox_xyxy": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "kind": "diagram",
+        "description": "Printed body diagram showing anterior and posterior views of a human figure for marking bed sore locations, with handwritten annotations indicating no bed sores present."
+      }
+    ],
+    "extraction_error": null
+  },
+  "15": {
+    "page_number": 15,
+    "heading": "PROCEDURE CHART",
+    "body_markdown": "Weight: 71kg\nDepartment: Internal Medicine\n\nDate: 26/8/26, 27/12/22, 28/12/26, 1/3/26, 2/3/26\n\nProcedures:\n- I.V Cannulization: yes (18-G), yes 18G, yes 18G, yes 18G, yes 21G\n- N.G. Tube Inscertion: \n- Felley's Catheterisation: yes 16F, yes 16G, yes 16G, Pt. Removed\n- L.P.:\n- I.C.D.:\n- C.V.P.:\n- Intubation:\n- P.D.:\n- Phototherapy: yes\n- Urine C./S.: yes\n- Blood C./S.: yes\n- PB Sets & Vein O Line: yes (100ml), yes, yes, yes, yes\n- Oxygen: yes\n- Ventilator:\n- Bubble CPAP:\n- NPO2:\n- HFNC:\n- Viral Serology/Study:\n- Bone marrow:\n- USG/ECHO: yes\n- Tapping:\n- Blood Transfussion:\n- Dressing:\n\nSignature:",
+    "tables": [
+      {
+        "caption": "PROCEDURE CHART",
+        "columns": [
+          "Procedures",
+          "26/8/26",
+          "27/12/22",
+          "28/12/26",
+          "1/3/26",
+          "2/3/26"
+        ],
+        "rows": [
+          [
+            "I.V Cannulization",
+            "yes (18-G)",
+            "yes 18G",
+            "yes 18G",
+            "yes 18G",
+            "yes 21G"
+          ],
+          [
+            "N.G. Tube Inscertion",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Felley's Catheterisation",
+            "yes 16F",
+            "yes 16G",
+            "yes 16G",
+            "Pt. Removed",
+            ""
+          ],
+          [
+            "L.P.",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "I.C.D.",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "C.V.P.",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Intubation",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "P.D.",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Phototherapy",
+            "",
+            "yes",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Urine C./S.",
+            "",
+            "yes",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Blood C./S.",
+            "",
+            "yes",
+            "",
+            "",
+            ""
+          ],
+          [
+            "PB Sets & Vein O Line",
+            "yes (100ml)",
+            "yes",
+            "yes",
+            "yes",
+            "yes"
+          ],
+          [
+            "Oxygen",
+            "yes",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Ventilator",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Bubble CPAP",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "NPO2",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HFNC",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Viral Serology/Study",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Bone marrow",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "USG/ECHO",
+            "",
+            "yes",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Tapping",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Blood Transfussion",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Dressing",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| Procedures | 26/8/26 | 27/12/22 | 28/12/26 | 1/3/26 | 2/3/26 |\n|---|---|---|---|---|---|\n| I.V Cannulization | yes (18-G) | yes 18G | yes 18G | yes 18G | yes 21G |\n| N.G. Tube Inscertion | | | | | |\n| Felley's Catheterisation | yes 16F | yes 16G | yes 16G | Pt. Removed | |\n| L.P. | | | | | |\n| I.C.D. | | | | | |\n| C.V.P. | | | | | |\n| Intubation | | | | | |\n| P.D. | | | | | |\n| Phototherapy | | yes | | | |\n| Urine C./S. | | yes | | | |\n| Blood C./S. | | yes | | | |\n| PB Sets & Vein O Line | yes (100ml) | yes | yes | yes | yes |\n| Oxygen | yes | | | | |\n| Ventilator | | | | | |\n| Bubble CPAP | | | | | |\n| NPO2 | | | | | |\n| HFNC | | | | | |\n| Viral Serology/Study | | | | | |\n| Bone marrow | | | | | |\n| USG/ECHO | | yes | | | |\n| Tapping | | | | | |\n| Blood Transfussion | | | | | |\n| Dressing | | | | | |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "16": {
+    "page_number": 16,
+    "heading": "NURSING ASSESSMENT ON ADMISSION",
+    "body_markdown": "Date & Time of Nursing Initial Assessment: 26-2-06 6:14 pm\nGeneral Consent Signed: Yes / No ✓\n\nVital Signs\nTemp 98°F\nPulse: 116 b/Min\nResp: 22 b/Min\nBP: 87/50\n\nHeight\nWeight 71 kg\nBlood Group\nSPO2 (if required) 98\nGRBS (if required) 443\n\nComplaints during admission and its duration\nFever, generalized weakness since 3 days\n\nNeurological\nOriented: Yes ✓ / No\nLevel of Consciousness Conscious ✓ / Semiconscious / Unconscious\nPupils: Equal ✓ / Unequal / Reactive / Sluggish\nSpeech: Clear ✓ / Slurred\nVisual Impairment: None ✓ / Wears Spectacles / Blind-L R\nHearing Impairment: None ✓ / Uses Aids / Deaf - L - R\nSpeech: Clear ✓ / Slurred\nExtremity Strength: Equal ✓ / Unequal\nPain: Yes / No ✓ Location: Body\n\nPain Scale\n0 No Pain\n2 Little Pain\n4 Mild Pain ✓\n6 Moderate Pain\n8 Severe Pain\n10 Worst Pain\n\nAirway / Breathing\nAirway: Clear / Obstructed\nDyspnea: Present / Absent ✓\nWheezing: Yes / No ✓\nCough: Yes / No ✓\nSputum: Yes / No ✓\n\nCirculation\nEdema: Present / Absent ✓\nLocation of Edema ✓\nSkin Perfusion: Warm ✓ / Dry / Cool / Diaphoretic\nCapillary refill: < 3 Secs ✓ / > 3 Secs\n\nSkin & Mucous Membrane\nColour: Fresh ✓ / Pale / Flushed / Cyanotic / Jaundiced\nTemp: Cool / Warm ✓ / Hot\nMoisture: Dry / Clammy\nTurgor: Good ✓ / Fair / Poor\nMucous membrane: Intact ✓ / Impaired\nCondition: Pink ✓ / Pale / Moist / Dry\n\nGastrointestinal\nLoss of Appetite: Yes / No ✓\nNausea / Vomiting / Diarrhoea\nConstipation\nAbdomen: Soft ✓ / Firm / Tender / Distention / Expelling Flatus\nSwallowing difficulty: Yes / No ✓\n\nGenitourinary\nDysuria: Yes / No ✓\nFrequency:\nIncontinence: Yes / No ✓\nHematuria: Yes / No ✓\n\nAny Drug Allergy\nNOT known",
+    "tables": [
+      {
+        "caption": null,
+        "columns": [
+          "Section",
+          "Details",
+          "",
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "Date & Time of Nursing Initial Assessment:",
+            "26-2-06 6:14 pm",
+            "",
+            "General Consent Signed:",
+            "Yes ✓ / No"
+          ],
+          [
+            "Vital Signs",
+            "Temp 98°F",
+            "Pulse: 116 b/Min",
+            "Resp: 22 b/Min",
+            "BP: 87/50"
+          ],
+          [
+            "Height",
+            "Weight 71 kg",
+            "Blood Group",
+            "SPO2 (if required) 98",
+            "GRBS (if required) 443"
+          ],
+          [
+            "Complaints during admission and its duration",
+            "Fever, generalized weakness since 3 days",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Neurological",
+            "Oriented: Yes ✓ / No",
+            "Speech: Clear ✓ / Slurred",
+            "Speech: Clear ✓ / Slurred",
+            ""
+          ],
+          [
+            "",
+            "Level of Consciousness Conscious ✓ / Semiconscious / Unconscious",
+            "Visual Impairment: None ✓ / Wears Spectacles / Blind-L R",
+            "Extremity Strength: Equal ✓ / Unequal",
+            ""
+          ],
+          [
+            "",
+            "Pupils: Equal ✓ / Unequal / Reactive / Sluggish",
+            "Hearing Impairment: None ✓ / Uses Aids / Deaf - L - R",
+            "Pain: Yes / No ✓ Location: Body",
+            ""
+          ],
+          [
+            "Pain Scale",
+            "0 No Pain, 2 Little Pain, 4 Mild Pain ✓, 6 Moderate Pain, 8 Severe Pain, 10 Worst Pain",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Airway / Breathing",
+            "Airway: Clear / Obstructed",
+            "Dyspnea: Present / Absent ✓",
+            "Cough: Yes / No ✓",
+            ""
+          ],
+          [
+            "",
+            "Wheezing: Yes / No ✓",
+            "",
+            "Sputum: Yes / No ✓",
+            ""
+          ],
+          [
+            "Circulation",
+            "Edema: Present / Absent ✓",
+            "",
+            "Capillary refill: < 3 Secs ✓ / > 3 Secs",
+            ""
+          ],
+          [
+            "",
+            "Location of Edema ✓",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Skin Perfusion: Warm ✓ / Dry / Cool / Diaphoretic",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Skin & Mucous Membrane",
+            "Colour: Fresh ✓ / Pale / Flushed / Cyanotic / Jaundiced",
+            "",
+            "Turgor: Good ✓ / Fair / Poor",
+            ""
+          ],
+          [
+            "",
+            "Temp: Cool / Warm ✓ / Hot",
+            "",
+            "Mucous membrane: Intact ✓ / Impaired",
+            ""
+          ],
+          [
+            "",
+            "Moisture: Dry / Clammy",
+            "",
+            "Condition: Pink ✓ / Pale / Moist / Dry",
+            ""
+          ],
+          [
+            "Gastrointestinal",
+            "Loss of Appetite: Yes / No ✓",
+            "Abdomen: Soft ✓ / Firm / Tender / Distention / Expelling Flatus",
+            "Swallowing difficulty: Yes / No ✓",
+            ""
+          ],
+          [
+            "",
+            "Nausea / Vomiting / Diarrhoea",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Constipation",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Genitourinary",
+            "Dysuria: Yes / No ✓",
+            "Hematuria: Yes / No ✓",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Frequency:",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Incontinence: Yes / No ✓",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Any Drug Allergy",
+            "NOT known",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| Section | Details | | | |\n|---|---|---|---|---|\n| Date & Time of Nursing Initial Assessment: | 26-2-06 6:14 pm | | General Consent Signed: | Yes ✓ / No |\n| Vital Signs | Temp 98°F | Pulse: 116 b/Min | Resp: 22 b/Min | BP: 87/50 |\n| Height | Weight 71 kg | Blood Group | SPO2 (if required) 98 | GRBS (if required) 443 |\n| Complaints during admission and its duration | Fever, generalized weakness since 3 days | | | |\n| Neurological | Oriented: Yes ✓ / No | Speech: Clear ✓ / Slurred | Speech: Clear ✓ / Slurred | |\n| | Level of Consciousness Conscious ✓ / Semiconscious / Unconscious | Visual Impairment: None ✓ / Wears Spectacles / Blind-L R | Extremity Strength: Equal ✓ / Unequal | |\n| | Pupils: Equal ✓ / Unequal / Reactive / Sluggish | Hearing Impairment: None ✓ / Uses Aids / Deaf - L - R | Pain: Yes / No ✓ Location: Body | |\n| Pain Scale | 0 No Pain, 2 Little Pain, 4 Mild Pain ✓, 6 Moderate Pain, 8 Severe Pain, 10 Worst Pain | | | |\n| Airway / Breathing | Airway: Clear / Obstructed | Dyspnea: Present / Absent ✓ | Cough: Yes / No ✓ | |\n| | Wheezing: Yes / No ✓ | | Sputum: Yes / No ✓ | |\n| Circulation | Edema: Present / Absent ✓ | | Capillary refill: < 3 Secs ✓ / > 3 Secs | |\n| | Location of Edema ✓ | | | |\n| | Skin Perfusion: Warm ✓ / Dry / Cool / Diaphoretic | | | |\n| Skin & Mucous Membrane | Colour: Fresh ✓ / Pale / Flushed / Cyanotic / Jaundiced | | Turgor: Good ✓ / Fair / Poor | |\n| | Temp: Cool / Warm ✓ / Hot | | Mucous membrane: Intact ✓ / Impaired | |\n| | Moisture: Dry / Clammy | | Condition: Pink ✓ / Pale / Moist / Dry | |\n| Gastrointestinal | Loss of Appetite: Yes / No ✓ | Abdomen: Soft ✓ / Firm / Tender / Distention / Expelling Flatus | Swallowing difficulty: Yes / No ✓ | |\n| | Nausea / Vomiting / Diarrhoea | | | |\n| | Constipation | | | |\n| Genitourinary | Dysuria: Yes / No ✓ | Hematuria: Yes / No ✓ | | |\n| | Frequency: | | | |\n| | Incontinence: Yes / No ✓ | | | |\n| Any Drug Allergy | NOT known | | | |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "17": {
+    "page_number": 17,
+    "heading": "NURSES NOTES",
+    "body_markdown": "Known Drug Allergies — not known —\n\n26/5/26\n\n→ patient Received to casualty.\n→ patient complaints to\nfever and general weakness.\n→ patient conscious and\noriented.\n→ patient checked the vital\nsign and recorded in\nER chart.\n→ patient seen by Dr.\n→ patient IV cannulation\ndone on L hand.\n→ patient IV medications\ngiven.\n→ patient blood investigations\nsend to lab collect the\nall Reports.\n→ patient ECG done.\n→ patient provided to bed\nposition.\n→ patient case and blood\nreports inform to Dr. Sunya\nSampad.\n→ patient Admission to HDU.\n→ patient Hand out to 3rd floor\nHDU evening staff.\n\nNB : All injections to be initiated by persons administering and witnessing\n\n* Date Of Admission 22/5/25\n** Known Drug Allergies not known",
+    "tables": [
+      {
+        "caption": null,
+        "columns": [
+          "Date & Time",
+          "Observation / Nsg Action / Response / Plan",
+          "Staff Name & ID"
+        ],
+        "rows": [
+          [
+            "26/5/26",
+            "→ patient Received to casualty.\n→ patient complaints to\nfever and general weakness.\n→ patient conscious and\noriented.\n→ patient checked the vital\nsign and recorded in\nER chart.\n→ patient seen by Dr.\n→ patient IV cannulation\ndone on L hand.\n→ patient IV medications\ngiven.\n→ patient blood investigations\nsend to lab collect the\nall Reports.\n→ patient ECG done.\n→ patient provided to bed\nposition.\n→ patient case and blood\nreports inform to Dr. Sunya\nSampad.\n→ patient Admission to HDU.\n→ patient Hand out to 3rd floor\nHDU evening staff.",
+            ""
+          ]
+        ],
+        "markdown": "| Date & Time | Observation / Nsg Action / Response / Plan | Staff Name & ID |\n|---|---|---|\n| 26/5/26 | → patient Received to casualty.\\n→ patient complaints to\\nfever and general weakness.\\n→ patient conscious and\\noriented.\\n→ patient checked the vital\\nsign and recorded in\\nER chart.\\n→ patient seen by Dr.\\n→ patient IV cannulation\\ndone on L hand.\\n→ patient IV medications\\ngiven.\\n→ patient blood investigations\\nsend to lab collect the\\nall Reports.\\n→ patient ECG done.\\n→ patient provided to bed\\nposition.\\n→ patient case and blood\\nreports inform to Dr. Sunya\\nSampad.\\n→ patient Admission to HDU.\\n→ patient Hand out to 3rd floor\\nHDU evening staff. |  |"
+      }
+    ],
+    "images": [
+      {
+        "bbox_xyxy": [
+          640,
+          960,
+          960,
+          1000
+        ],
+        "kind": "chart",
+        "description": "Pain scale diagram with six cartoon faces ranging from 0 (no hurt) to 10 (hurts worst), with labels: 0 NO HURT, 2 HURTS LITTLE BIT, 4 HURTS LITTLE MORE, 6 HURTS EVEN MORE, 8 HURTS WHOLE LOT, 10 HURTS WORST."
+      }
+    ],
+    "extraction_error": null
+  },
+  "18": {
+    "page_number": 18,
+    "heading": "NURSES NOTES",
+    "body_markdown": "Known Drug Allergies\n\nnot known\n\n28/12/24\n\nup\n\npatient received to EDW\nto 1st floor who\npatient said sounds dont\npatient counseled &\nconsious\n\nIV cannula & ID band\npresent AC pending\n\nDr.\n\n5:30pm\n\nRx, sutures dont Adv\nC/S ERBs 8th hourly\nPlc Remove TM\nCBC sr. creat Tms\n\n8pm\n\npatient change hand\nover given to night\nduty staff\n\n8pm\n\npatient change hand\nover taken from evening\nduty staff\n\npatient conscious &\noriented\n\npatient IV cannula & ID\nband present\n\n9pm\n\npatient vitals checked\n& recorded to moni\n-toring chart\n\nNB : All injections to be initiated by persons administering and witnessing\n\n* Date Of Admission\n** Known Drug Allergies",
+    "tables": [
+      {
+        "caption": null,
+        "columns": [
+          "Date & Time",
+          "Observation / Nsg Action / Response / Plan",
+          "Staff Name & ID"
+        ],
+        "rows": [
+          [
+            "28/12/24 up",
+            "patient received to EDW to 1st floor who patient said sounds dont patient counseled & consious",
+            ""
+          ],
+          [
+            "",
+            "IV cannula & ID band present AC pending",
+            ""
+          ],
+          [
+            "",
+            "Dr.",
+            ""
+          ],
+          [
+            "5:30pm",
+            "Rx, sutures dont Adv C/S ERBs 8th hourly Plc Remove TM CBC sr. creat Tms",
+            ""
+          ],
+          [
+            "8pm",
+            "patient change hand over given to night duty staff",
+            ""
+          ],
+          [
+            "8pm",
+            "patient change hand over taken from evening duty staff",
+            ""
+          ],
+          [
+            "",
+            "patient conscious & oriented",
+            ""
+          ],
+          [
+            "",
+            "patient IV cannula & ID band present",
+            ""
+          ],
+          [
+            "9pm",
+            "patient vitals checked & recorded to moni -toring chart",
+            ""
+          ]
+        ],
+        "markdown": "| Date & Time | Observation / Nsg Action / Response / Plan | Staff Name & ID |\n|---|---|---|\n| 28/12/24 up | patient received to EDW to 1st floor who patient said sounds dont patient counseled & consious | |\n| | IV cannula & ID band present AC pending | |\n| | Dr. | |\n| 5:30pm | Rx, sutures dont Adv C/S ERBs 8th hourly Plc Remove TM CBC sr. creat Tms | |\n| 8pm | patient change hand over given to night duty staff | |\n| 8pm | patient change hand over taken from evening duty staff | |\n| | patient conscious & oriented | |\n| | patient IV cannula & ID band present | |\n| 9pm | patient vitals checked & recorded to moni -toring chart | |"
+      }
+    ],
+    "images": [
+      {
+        "bbox_xyxy": [
+          640,
+          960,
+          960,
+          1000
+        ],
+        "kind": "chart",
+        "description": "Pain scale chart with six faces showing levels from 0 (no hurt) to 10 (hurts worst)."
+      }
+    ],
+    "extraction_error": null
+  },
+  "19": {
+    "page_number": 19,
+    "heading": "NURSES NOTES",
+    "body_markdown": "Known Drug Allergies\n28/2/26 - not known\n\n| Date & Time | Observation / Nsg Action / Response / Plan | Staff Name & ID |\n| 10pm | patient oral med pack given as per drug chart | |\n| 11pm | patient rem 105°F to inform mr rakesh sir to advise | |\n| 1/3/26 12am | in j - sumol 1gm stat patient spcl rounds done no any fresh complain | |\n| 2am | patient spcl rounds done patient slept well | |\n| 5am | patient sick bed meeting done | |\n| 6am | patient gw medically given as per drug chart | |\n| 7am | patient CBC, s-creat send to lab report due | |\n| 7:05am | patient R/C removed | |\n| 8am | patient change hang out gw to morning duty | |\n\nNB : All injections to be initiated by persons administering and witnessing\n\n* Date Of Admission\n** Known Drug Allergies",
+    "tables": [
+      {
+        "caption": null,
+        "columns": [
+          "Date & Time",
+          "Observation / Nsg Action / Response / Plan",
+          "Staff Name & ID"
+        ],
+        "rows": [
+          [
+            "10pm",
+            "patient oral med pack given as per drug chart",
+            ""
+          ],
+          [
+            "11pm",
+            "patient rem 105°F to inform mr rakesh sir to advise",
+            ""
+          ],
+          [
+            "1/3/26 12am",
+            "in j - sumol 1gm stat patient spcl rounds done no any fresh complain",
+            ""
+          ],
+          [
+            "2am",
+            "patient spcl rounds done patient slept well",
+            ""
+          ],
+          [
+            "5am",
+            "patient sick bed meeting done",
+            ""
+          ],
+          [
+            "6am",
+            "patient gw medically given as per drug chart",
+            ""
+          ],
+          [
+            "7am",
+            "patient CBC, s-creat send to lab report due",
+            ""
+          ],
+          [
+            "7:05am",
+            "patient R/C removed",
+            ""
+          ],
+          [
+            "8am",
+            "patient change hang out gw to morning duty",
+            ""
+          ]
+        ],
+        "markdown": "| Date & Time | Observation / Nsg Action / Response / Plan | Staff Name & ID |\n|---|---|---|\n| 10pm | patient oral med pack given as per drug chart | |\n| 11pm | patient rem 105°F to inform mr rakesh sir to advise | |\n| 1/3/26 12am | in j - sumol 1gm stat patient spcl rounds done no any fresh complain | |\n| 2am | patient spcl rounds done patient slept well | |\n| 5am | patient sick bed meeting done | |\n| 6am | patient gw medically given as per drug chart | |\n| 7am | patient CBC, s-creat send to lab report due | |\n| 7:05am | patient R/C removed | |\n| 8am | patient change hang out gw to morning duty | |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "20": {
+    "page_number": 20,
+    "heading": "NURSES NOTES",
+    "body_markdown": "Known Drug Allergies\n\nnot known\n\n| Date & Time | Observation / Nsg Action / Response / Plan | Staff Name & ID |\n|---|---|---|\n| 13/26 9pm | patient charge hand over taken to night duty staff to morning duty staff. patient said oxalando done patient oriented & consi- -ous IV cannula & IV band present vital sign checked & recorded for monitor- -ing chart oral medication advised as per drug chart | |\n| 10pm | | |\n| 11:00pm | Dr. mum scan dont advice CT | |\n| 2pm | IV medication given as per drug chart | |\n| 4pm | Patient vitals are checked & recorded | |\n| 6pm | Patient Temperature Checked Temperature is 99.1°F Inform to Duty doctor and patient spong bath given | |\n\nNB : All injections to be initiated by persons administering and witnessing\n\n* Date Of Admission\n\n** Known Drug Allergies",
+    "tables": [
+      {
+        "caption": null,
+        "columns": [
+          "Date & Time",
+          "Observation / Nsg Action / Response / Plan",
+          "Staff Name & ID"
+        ],
+        "rows": [
+          [
+            "13/26 9pm",
+            "patient charge hand over taken to night duty staff to morning duty staff. patient said oxalando done patient oriented & consi- -ous IV cannula & IV band present vital sign checked & recorded for monitor- -ing chart oral medication advised as per drug chart",
+            ""
+          ],
+          [
+            "10pm",
+            "",
+            ""
+          ],
+          [
+            "11:00pm",
+            "Dr. mum scan dont advice CT",
+            ""
+          ],
+          [
+            "2pm",
+            "IV medication given as per drug chart",
+            ""
+          ],
+          [
+            "4pm",
+            "Patient vitals are checked & recorded",
+            ""
+          ],
+          [
+            "6pm",
+            "Patient Temperature Checked Temperature is 99.1°F Inform to Duty doctor and patient spong bath given",
+            ""
+          ]
+        ],
+        "markdown": "| Date & Time | Observation / Nsg Action / Response / Plan | Staff Name & ID |\n|---|---|---|\n| 13/26 9pm | patient charge hand over taken to night duty staff to morning duty staff. patient said oxalando done patient oriented & consi- -ous IV cannula & IV band present vital sign checked & recorded for monitor- -ing chart oral medication advised as per drug chart | |\n| 10pm | | |\n| 11:00pm | Dr. mum scan dont advice CT | |\n| 2pm | IV medication given as per drug chart | |\n| 4pm | Patient vitals are checked & recorded | |\n| 6pm | Patient Temperature Checked Temperature is 99.1°F Inform to Duty doctor and patient spong bath given | |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "21": {
+    "page_number": 21,
+    "heading": "NURSES NOTES",
+    "body_markdown": "Known Drug Allergies\n\n1/3/26 — No\n\n7pm — Patient Chief complaints on leg pain, inform to duty doctor advice Rx given\n\n8pm — cgm Rx given, patient hand over given to night duty staff\n\n8pm — patient charge hand over taken from evening duty staff\n\n— patient conscious & oriented\n\n— patient Rx cannula & ad band present\n\n9pm — padding upper checked & recorded to monitoring chart\n\n10pm — patient oral medication given as per drug chart\n\n2/3/26\n\n12am — patient side rounds done. no any fresh complaints\n\n2am — patient side rounds done. patient slept well\n\nNB : All injections to be initiated by persons administering and witnessing\n\n* Date Of Admission\n** Known Drug Allergies",
+    "tables": [
+      {
+        "caption": null,
+        "columns": [
+          "Date & Time",
+          "Observation / Nsg Action / Response / Plan",
+          "Staff Name & ID"
+        ],
+        "rows": [
+          [
+            "7pm",
+            "Patient Chief complaints on leg pain, inform to duty doctor advice Rx given",
+            ""
+          ],
+          [
+            "8pm",
+            "cgm Rx given, patient hand over given to night duty staff",
+            ""
+          ],
+          [
+            "8pm",
+            "patient charge hand over taken from evening duty staff",
+            ""
+          ],
+          [
+            "",
+            "patient conscious & oriented",
+            ""
+          ],
+          [
+            "",
+            "patient Rx cannula & ad band present",
+            ""
+          ],
+          [
+            "9pm",
+            "padding upper checked & recorded to monitoring chart",
+            ""
+          ],
+          [
+            "10pm",
+            "patient oral medication given as per drug chart",
+            ""
+          ],
+          [
+            "2/3/26 12am",
+            "patient side rounds done. no any fresh complaints",
+            ""
+          ],
+          [
+            "2am",
+            "patient side rounds done. patient slept well",
+            ""
+          ]
+        ],
+        "markdown": "| Date & Time | Observation / Nsg Action / Response / Plan | Staff Name & ID |\n|---|---|---|\n| 7pm | Patient Chief complaints on leg pain, inform to duty doctor advice Rx given | |\n| 8pm | cgm Rx given, patient hand over given to night duty staff | |\n| 8pm | patient charge hand over taken from evening duty staff | |\n| | patient conscious & oriented | |\n| | patient Rx cannula & ad band present | |\n| 9pm | padding upper checked & recorded to monitoring chart | |\n| 10pm | patient oral medication given as per drug chart | |\n| 2/3/26 12am | patient side rounds done. no any fresh complaints | |\n| 2am | patient side rounds done. patient slept well | |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "22": {
+    "page_number": 22,
+    "heading": "NURSES NOTES",
+    "body_markdown": "Known Drug Allergies\n\n- not known -\n\n5 AM — patient side bed meeting done.\n\n6 AM — patient qv medication given as per drug chart\n\n7 AM — patient B/PBS checked & recorded to B/PBS chart\n\n8 AM — patient charge hand over given to morning duty staff\n\n8 AM — Patient hand over taken from Night duty staff\n\n→ Patient is conscious & oriented\n\n→ Patient vitals are checked & recorded\n\n9 AM — patient bed round is done\n\n10 AM — Patient oral medication Adexa as per drug chart\n\n10:30 AM — Patient seen by Dr ___ & advice discharge\n\non Request & oatho opnion\n\n→ Patient seen by Dr ___\n\n12 PM — advice x-ray\n\noffer leave inform Dr\n\nNB : All injections to be initiated by persons administering and witnessing\n\n* Date Of Admission\n\n** Known Drug Allergies",
+    "tables": [
+      {
+        "caption": null,
+        "columns": [
+          "Date & Time",
+          "Observation / Nsg Action / Response / Plan",
+          "Staff Name & ID"
+        ],
+        "rows": [
+          [
+            "5 AM",
+            "patient side bed meeting done.",
+            ""
+          ],
+          [
+            "6 AM",
+            "patient qv medication given as per drug chart",
+            ""
+          ],
+          [
+            "7 AM",
+            "patient B/PBS checked & recorded to B/PBS chart",
+            ""
+          ],
+          [
+            "8 AM",
+            "patient charge hand over given to morning duty staff",
+            ""
+          ],
+          [
+            "8 AM",
+            "Patient hand over taken from Night duty staff",
+            ""
+          ],
+          [
+            "",
+            "Patient is conscious & oriented",
+            ""
+          ],
+          [
+            "",
+            "Patient vitals are checked & recorded",
+            ""
+          ],
+          [
+            "9 AM",
+            "patient bed round is done",
+            ""
+          ],
+          [
+            "10 AM",
+            "Patient oral medication Adexa as per drug chart",
+            ""
+          ],
+          [
+            "10:30 AM",
+            "Patient seen by Dr ___ & advice discharge",
+            ""
+          ],
+          [
+            "",
+            "on Request & oatho opnion",
+            ""
+          ],
+          [
+            "",
+            "Patient seen by Dr ___",
+            ""
+          ],
+          [
+            "12 PM",
+            "advice x-ray\noffer leave inform Dr",
+            ""
+          ]
+        ],
+        "markdown": "| Date & Time | Observation / Nsg Action / Response / Plan | Staff Name & ID |\n|---|---|---|\n| 5 AM | patient side bed meeting done. | |\n| 6 AM | patient qv medication given as per drug chart | |\n| 7 AM | patient B/PBS checked & recorded to B/PBS chart | |\n| 8 AM | patient charge hand over given to morning duty staff | |\n| 8 AM | Patient hand over taken from Night duty staff | |\n|  | Patient is conscious & oriented | |\n|  | Patient vitals are checked & recorded | |\n| 9 AM | patient bed round is done | |\n| 10 AM | Patient oral medication Adexa as per drug chart | |\n| 10:30 AM | Patient seen by Dr ___ & advice discharge | |\n|  | on Request & oatho opnion | |\n|  | Patient seen by Dr ___ | |\n| 12 PM | advice x-ray offer leave inform Dr | |"
+      }
+    ],
+    "images": [
+      {
+        "bbox_xyxy": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "kind": "diagram",
+        "description": "Pain scale diagram with six cartoon faces numbered 0 to 10, labeled from 'NO HURT' to 'HURTS WORST' at the bottom of the page."
+      }
+    ],
+    "extraction_error": null
+  },
+  "23": {
+    "page_number": 23,
+    "heading": "NURSES NOTES",
+    "body_markdown": "Known Drug Allergies\n\n| Date & Time | Observation / Nsg Action / Response / Plan | Staff Name & ID |\n|---|---|---|\n| ppm | Parent f/u send to discharge summary & billing | |\n| | file received to summary & billing | |\n| 2pm | Advise medication explain health education given | |\n| | opd file original summary all original reports send to patient attend | |\n| 3pm | IV band removed IV cannula not removed | |\n| | IV discharge busy IV medication Advised | |\n| | billing clear, & clear ship received | |\n| 4pm | patient get discharge. | |\n\nNB : All injections to be initiated by persons administering and witnessing\n* Date Of Admission\n** Known Drug Allergies",
+    "tables": [
+      {
+        "caption": "NURSES NOTES",
+        "columns": [
+          "Date & Time",
+          "Observation / Nsg Action / Response / Plan",
+          "Staff Name & ID"
+        ],
+        "rows": [
+          [
+            "ppm",
+            "Parent f/u send to discharge summary & billing",
+            ""
+          ],
+          [
+            "",
+            "file received to summary & billing",
+            ""
+          ],
+          [
+            "2pm",
+            "Advise medication explain health education given",
+            ""
+          ],
+          [
+            "",
+            "opd file original summary all original reports send to patient attend",
+            ""
+          ],
+          [
+            "3pm",
+            "IV band removed IV cannula not removed",
+            ""
+          ],
+          [
+            "",
+            "IV discharge busy IV medication Advised",
+            ""
+          ],
+          [
+            "",
+            "billing clear, & clear ship received",
+            ""
+          ],
+          [
+            "4pm",
+            "patient get discharge.",
+            ""
+          ]
+        ],
+        "markdown": "| Date & Time | Observation / Nsg Action / Response / Plan | Staff Name & ID |\n|---|---|---|\n| ppm | Parent f/u send to discharge summary & billing | |\n| | file received to summary & billing | |\n| 2pm | Advise medication explain health education given | |\n| | opd file original summary all original reports send to patient attend | |\n| 3pm | IV band removed IV cannula not removed | |\n| | IV discharge busy IV medication Advised | |\n| | billing clear, & clear ship received | |\n| 4pm | patient get discharge. | |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "24": {
+    "page_number": 24,
+    "heading": "DISCHARGE CHECK LIST",
+    "body_markdown": "DISCHARGE CHECK LIST\n\nPATIENT DETAILS\nFULL NAME\nAGE/GENDER\nIP NO\nDATE OF ADMISSION\nDATE OF DISCHARGE\n\nDISCHARGE SUMMARY\nDISCHARGE MEDICATION\nBLOOD REPORTS\nRADIOLOGY REPORTS-CT/X-RAY\nUSG REPORTS\nMRI REPORTS\nECG\nECHO\nPATIENT IP BANDS\nIV CANNULA\nCVP\nOXYGEN\nOTHER REPORTS OR FORMS\nOPD FILE AND OLD REPORTS\nBILLING CLEARANCE\nICU Chart\n\nDISCHARGE STAFFS NAME:\nCROSS CHECKED INCHARGE\nRECEIVED PATIENT OR ATTENE",
+    "tables": [
+      {
+        "caption": null,
+        "columns": [
+          "SL NO",
+          "DETAILS",
+          "REMARKS"
+        ],
+        "rows": [
+          [
+            "1",
+            "PATIENT DETAILS\nFULL NAME\nAGE/GENDER\nIP NO\nDATE OF ADMISSION\nDATE OF DISCHARGE",
+            ""
+          ],
+          [
+            "2",
+            "DISCHARGE SUMMARY",
+            "given ✓"
+          ],
+          [
+            "3",
+            "DISCHARGE MEDICATION",
+            "Advised by ✓"
+          ],
+          [
+            "4",
+            "BLOOD REPORTS",
+            "given ✓"
+          ],
+          [
+            "5",
+            "RADIOLOGY REPORTS-CT/X-RAY",
+            "given ✓"
+          ],
+          [
+            "6",
+            "USG REPORTS",
+            "given ✓"
+          ],
+          [
+            "7",
+            "MRI REPORTS",
+            "N/A"
+          ],
+          [
+            "8",
+            "ECG",
+            "given ✓"
+          ],
+          [
+            "9",
+            "ECHO",
+            "given ✓"
+          ],
+          [
+            "10",
+            "PATIENT IP BANDS",
+            "Removed ✓"
+          ],
+          [
+            "11",
+            "IV CANNULA",
+            "not removed\nTo be discharg"
+          ],
+          [
+            "12",
+            "CVP",
+            "N/A"
+          ],
+          [
+            "13",
+            "OXYGEN",
+            "N/A"
+          ],
+          [
+            "14",
+            "OTHER REPORTS OR FORMS",
+            "given ✓"
+          ],
+          [
+            "15",
+            "OPD FILE AND OLD REPORTS",
+            "given ✓"
+          ],
+          [
+            "16",
+            "BILLING CLEARANCE",
+            "clear ✓"
+          ],
+          [
+            "17",
+            "ICU Chart",
+            "Attached"
+          ]
+        ],
+        "markdown": "| SL NO | DETAILS | REMARKS |\n|---|---|---|\n| 1 | PATIENT DETAILS<br>FULL NAME<br>AGE/GENDER<br>IP NO<br>DATE OF ADMISSION<br>DATE OF DISCHARGE |  |\n| 2 | DISCHARGE SUMMARY | given ✓ |\n| 3 | DISCHARGE MEDICATION | Advised by ✓ |\n| 4 | BLOOD REPORTS | given ✓ |\n| 5 | RADIOLOGY REPORTS-CT/X-RAY | given ✓ |\n| 6 | USG REPORTS | given ✓ |\n| 7 | MRI REPORTS | N/A |\n| 8 | ECG | given ✓ |\n| 9 | ECHO | given ✓ |\n| 10 | PATIENT IP BANDS | Removed ✓ |\n| 11 | IV CANNULA | not removed<br>To be discharg |\n| 12 | CVP | N/A |\n| 13 | OXYGEN | N/A |\n| 14 | OTHER REPORTS OR FORMS | given ✓ |\n| 15 | OPD FILE AND OLD REPORTS | given ✓ |\n| 16 | BILLING CLEARANCE | clear ✓ |\n| 17 | ICU Chart | Attached |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "25": {
+    "page_number": 25,
+    "heading": "DIABETES HOSPITAL MONITORING CHART",
+    "body_markdown": "BS-Blood Sugar(GRBSL/RBSL)",
+    "tables": [
+      {
+        "caption": "DIABETES HOSPITAL MONITORING CHART",
+        "columns": [
+          "DATE",
+          "values",
+          "BBF",
+          "ABF",
+          "BL",
+          "AL",
+          "BD",
+          "AD",
+          "Midnight",
+          "Remarks"
+        ],
+        "rows": [
+          [
+            "28/3/96",
+            "BS",
+            "",
+            "",
+            "267",
+            "",
+            "389",
+            "",
+            "",
+            "2"
+          ],
+          [
+            "",
+            "Insulin dose",
+            "",
+            "",
+            "16U",
+            "",
+            "20U",
+            "",
+            "",
+            ""
+          ],
+          [
+            "1/3/96",
+            "BS",
+            "265",
+            "",
+            "177",
+            "",
+            "270 mgdl",
+            "",
+            "",
+            "3"
+          ],
+          [
+            "",
+            "Insulin dose",
+            "22U H.A",
+            "",
+            "12U (Trilankay)",
+            "",
+            "12U",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2/3/96",
+            "BS",
+            "217",
+            "",
+            "167 mgdl",
+            "",
+            "",
+            "",
+            "1"
+          ],
+          [
+            "",
+            "Insulin dose",
+            "18U (H.A)",
+            "",
+            "12U (Trilankay)",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "BS",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Insulin dose",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "BS",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Insulin dose",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "BS",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Insulin dose",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "BS",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Insulin dose",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| DATE | values | BBF | ABF | BL | AL | BD | AD | Midnight | Remarks |\n|---|---|---|---|---|---|---|---|---|---|\n| 28/3/96 | BS | | | 267 | | 389 | | | 2 |\n| | Insulin dose | | | 16U | | 20U | | | |\n| 1/3/96 | BS | 265 | | 177 | | 270 mgdl | | | 3 |\n| | Insulin dose | 22U H.A | | 12U (Trilankay) | | 12U | | | |\n| 2/3/96 | BS | 217 | | 167 mgdl | | | | | 1 |\n| | Insulin dose | 18U (H.A) | | 12U (Trilankay) | | | | | |\n| | BS | | | | | | | | |\n| | Insulin dose | | | | | | | | |\n| | BS | | | | | | | | |\n| | Insulin dose | | | | | | | | |\n| | BS | | | | | | | | |\n| | Insulin dose | | | | | | | | |\n| | BS | | | | | | | | |\n| | Insulin dose | | | | | | | | |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "26": {
+    "page_number": 26,
+    "heading": "",
+    "body_markdown": "",
+    "tables": [],
+    "images": [],
+    "extraction_error": "page 26 — could not parse VLM response as JSON.\nRaw (661 chars): '{\"heading\": \"CAUTI(Catheter Associated Urinary Tract Infection)\", \"tables\": [{\"rows\": [[\"\", \"Days\", \"Check the clinical indication why the catheter is in-situ. is it still required\", \"Routine daily meatal hygiene (catheter care)?\", \"Perform hand hygiene and wear gloves prior to catheter care/insertion/maintenance?\", \"Indwelling catheters secured?\", \"Sterile, continuously closed drainage system used?\", \"Catheter and drainage tube always connected?\", \"Unobstructed urine flow present?\", \"Collecting'"
+  },
+  "27": {
+    "page_number": 27,
+    "heading": "CLINICAL PATHOLOGY REPORT",
+    "body_markdown": "URINE ROUTINE\nPhysical Examination\nURINE PH 5.5\nCOLOUR PALE YELLOW\nAPPEARANCE SLIGHTLY TURBID\nSPECIFIC GRAVITY 1.015\nChemical Examination\nURINE ALBUMIN PRESENT +\nSUGAR PRESENT 1.5%\nKETONE BODIES PRESENT +\nBILE SALT ABSENT\nBILE PIGMENT ABSENT\nMicroscopic Examination\nPUS CELLS 4-5/hpf\nEPITHELIAL CELLS 1-2/hpf\nRBC'S 2-3/hpf\nNITRITE ABSENT\nBACTERIA ABSENT\nImpression: AMORPHOUS URATES PRESENT.\n***End of Report***\nPlease correlate laboratory results clinically. Contact laboratory for any clarification. All results are sample specific.\n\nBIOCHEMISTRY REPORT\nSERUM CREATININE 0.85 mg/dL 0.7 - 1.4\nRANDOM BLOOD SUGAR (RBS) 496.00 mg/dl 80 - 140\nSERUM ELECTROLYTES\nS.SODIUM 127.00 mmol/L 135 - 150\nS.POTASSIUM(K+) 3.64 mmol/L 3.5 - 5\nS.CHLORIDE 84.90 mmol/L 90 - 108\n***End of Report***\nPlease correlate laboratory results clinically. Contact laboratory for any clarification. All results are sample specific.",
+    "tables": [
+      {
+        "caption": "CLINICAL PATHOLOGY REPORT",
+        "columns": [
+          "INVESTIGATION",
+          "RESULT VALUE",
+          "UNIT",
+          "REFERENCE RANGE"
+        ],
+        "rows": [
+          [
+            "URINE PH",
+            "5.5",
+            "",
+            ""
+          ],
+          [
+            "COLOUR",
+            "PALE YELLOW",
+            "",
+            ""
+          ],
+          [
+            "APPEARANCE",
+            "SLIGHTLY TURBID",
+            "",
+            ""
+          ],
+          [
+            "SPECIFIC GRAVITY",
+            "1.015",
+            "",
+            ""
+          ],
+          [
+            "URINE ALBUMIN",
+            "PRESENT +",
+            "",
+            ""
+          ],
+          [
+            "SUGAR",
+            "PRESENT 1.5%",
+            "",
+            ""
+          ],
+          [
+            "KETONE BODIES",
+            "PRESENT +",
+            "",
+            ""
+          ],
+          [
+            "BILE SALT",
+            "ABSENT",
+            "",
+            ""
+          ],
+          [
+            "BILE PIGMENT",
+            "ABSENT",
+            "",
+            ""
+          ],
+          [
+            "PUS CELLS",
+            "4-5/hpf",
+            "",
+            ""
+          ],
+          [
+            "EPITHELIAL CELLS",
+            "1-2/hpf",
+            "",
+            ""
+          ],
+          [
+            "RBC'S",
+            "2-3/hpf",
+            "",
+            ""
+          ],
+          [
+            "NITRITE",
+            "ABSENT",
+            "",
+            ""
+          ],
+          [
+            "BACTERIA",
+            "ABSENT",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| INVESTIGATION | RESULT VALUE | UNIT | REFERENCE RANGE |\n|---|---|---|---|\n| URINE PH | 5.5 |  |  |\n| COLOUR | PALE YELLOW |  |  |\n| APPEARANCE | SLIGHTLY TURBID |  |  |\n| SPECIFIC GRAVITY | 1.015 |  |  |\n| URINE ALBUMIN | PRESENT + |  |  |\n| SUGAR | PRESENT 1.5% |  |  |\n| KETONE BODIES | PRESENT + |  |  |\n| BILE SALT | ABSENT |  |  |\n| BILE PIGMENT | ABSENT |  |  |\n| PUS CELLS | 4-5/hpf |  |  |\n| EPITHELIAL CELLS | 1-2/hpf |  |  |\n| RBC'S | 2-3/hpf |  |  |\n| NITRITE | ABSENT |  |  |\n| BACTERIA | ABSENT |  |  |"
+      },
+      {
+        "caption": "BIOCHEMISTRY REPORT",
+        "columns": [
+          "INVESTIGATION",
+          "RESULT VALUE",
+          "UNIT",
+          "REFERENCE RANGE"
+        ],
+        "rows": [
+          [
+            "SERUM CREATININE",
+            "0.85",
+            "mg/dL",
+            "0.7 - 1.4"
+          ],
+          [
+            "RANDOM BLOOD SUGAR (RBS)",
+            "496.00",
+            "mg/dl",
+            "80 - 140"
+          ],
+          [
+            "S.SODIUM",
+            "127.00",
+            "mmol/L",
+            "135 - 150"
+          ],
+          [
+            "S.POTASSIUM(K+)",
+            "3.64",
+            "mmol/L",
+            "3.5 - 5"
+          ],
+          [
+            "S.CHLORIDE",
+            "84.90",
+            "mmol/L",
+            "90 - 108"
+          ]
+        ],
+        "markdown": "| INVESTIGATION | RESULT VALUE | UNIT | REFERENCE RANGE |\n|---|---|---|---|\n| SERUM CREATININE | 0.85 | mg/dL | 0.7 - 1.4 |\n| RANDOM BLOOD SUGAR (RBS) | 496.00 | mg/dl | 80 - 140 |\n| S.SODIUM | 127.00 | mmol/L | 135 - 150 |\n| S.POTASSIUM(K+) | 3.64 | mmol/L | 3.5 - 5 |\n| S.CHLORIDE | 84.90 | mmol/L | 90 - 108 |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "28": {
+    "page_number": 28,
+    "heading": "BIOCHEMISTRY REPORT",
+    "body_markdown": "Please correlate laboratory results clinically. Contact laboratory for any clarification. All results are sample specific.\n\nPlease correlate laboratory results clinically. Contact laboratory for any clarification. All results are sample specific.",
+    "tables": [
+      {
+        "caption": "BIOCHEMISTRY REPORT",
+        "columns": [
+          "INVESTIGATION",
+          "RESULT VALUE",
+          "UNIT",
+          "REFERENCE RANGE"
+        ],
+        "rows": [
+          [
+            "ABG(Arterial Blood Gas) WITH LACTATE",
+            "",
+            "",
+            ""
+          ],
+          [
+            "pH",
+            "7.39",
+            "mm Hg",
+            "7.35 - 7.45"
+          ],
+          [
+            "pCO2",
+            "32.00",
+            "mm Hg",
+            ""
+          ],
+          [
+            "pO2",
+            "72",
+            "mmHg",
+            ""
+          ],
+          [
+            "Sodium [Na+]",
+            "114",
+            "mmol/L",
+            "136 - 146"
+          ],
+          [
+            "Potassium [K ]",
+            "2.65",
+            "mmol/L",
+            "3.4 - 4.5"
+          ],
+          [
+            "Chloride [Cl-]",
+            "83",
+            "mmol/L",
+            "98 - 107"
+          ],
+          [
+            "cCALCIUM",
+            "0.71",
+            "mmol/L",
+            "1.15 - 1.33"
+          ],
+          [
+            "HCT",
+            "36",
+            "%",
+            "35 - 50"
+          ],
+          [
+            "HAEMOGLOBIN",
+            "11.60",
+            "g/dL",
+            "12 - 16"
+          ],
+          [
+            "SO2(C)",
+            "94.20",
+            "%",
+            ""
+          ],
+          [
+            "CHCO3",
+            "19.20",
+            "mmol/L",
+            "20 - 28"
+          ],
+          [
+            "BE",
+            "-5.80",
+            "mmol/L",
+            ""
+          ],
+          [
+            "LACTATE",
+            "0.80",
+            "mmol/L",
+            "0.3 - 20"
+          ],
+          [
+            "***End of Report***",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| INVESTIGATION | RESULT VALUE | UNIT | REFERENCE RANGE |\n|---|---|---|---|\n| ABG(Arterial Blood Gas) WITH LACTATE | | | |\n| pH | 7.39 | mm Hg | 7.35 - 7.45 |\n| pCO2 | 32.00 | mm Hg | |\n| pO2 | 72 | mmHg | |\n| Sodium [Na+] | 114 | mmol/L | 136 - 146 |\n| Potassium [K ] | 2.65 | mmol/L | 3.4 - 4.5 |\n| Chloride [Cl-] | 83 | mmol/L | 98 - 107 |\n| cCALCIUM | 0.71 | mmol/L | 1.15 - 1.33 |\n| HCT | 36 | % | 35 - 50 |\n| HAEMOGLOBIN | 11.60 | g/dL | 12 - 16 |\n| SO2(C) | 94.20 | % | |\n| CHCO3 | 19.20 | mmol/L | 20 - 28 |\n| BE | -5.80 | mmol/L | |\n| LACTATE | 0.80 | mmol/L | 0.3 - 20 |\n| ***End of Report*** | | | |"
+      },
+      {
+        "caption": "HAEMATOLOGY REPORT",
+        "columns": [
+          "INVESTIGATION",
+          "RESULT VALUE",
+          "UNIT",
+          "REFERENCE RANGE"
+        ],
+        "rows": [
+          [
+            "COMPLETE BLOOD COUNT (CBC)",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HAEMOGLOBIN (HB)",
+            "12.0",
+            "gm/dl",
+            "13.5 - 17.5"
+          ],
+          [
+            "TOTAL COUNT",
+            "6680",
+            "Cells/cumm",
+            "4000 - 11000"
+          ],
+          [
+            "NEUTROPHILS",
+            "79.1",
+            "%",
+            "35 - 66"
+          ],
+          [
+            "LYMPHOCYTES",
+            "12.1",
+            "%",
+            "24 - 44"
+          ],
+          [
+            "MONOCYTES",
+            "7.9",
+            "%",
+            "3 - 6"
+          ],
+          [
+            "EOSINOPHILS",
+            "0.6",
+            "%",
+            "0 - 6"
+          ],
+          [
+            "BASOPHILS",
+            "0.3",
+            "%",
+            "0 - 1"
+          ],
+          [
+            "PLATELET COUNT",
+            "1.80",
+            "Lakhs/cumm",
+            "1.5 - 4.5"
+          ],
+          [
+            "RBC COUNT",
+            "4.57",
+            "mill/cumm",
+            "4.5 - 5.9"
+          ],
+          [
+            "PACKED CELL VOLUME(PCV)",
+            "35.9",
+            "%",
+            "37 - 53"
+          ],
+          [
+            "MCV",
+            "78.6",
+            "fl",
+            "80 - 100"
+          ],
+          [
+            "MCH",
+            "26.3",
+            "pg",
+            "25 - 35"
+          ],
+          [
+            "MCHC",
+            "33.4",
+            "g/dl",
+            "32 - 36"
+          ],
+          [
+            "RDW-CV",
+            "12.2",
+            "%",
+            "11.5 - 14"
+          ],
+          [
+            "MEAN PLATELET VOLUME(MPV)",
+            "10.9",
+            "fL",
+            "6.5 - 12"
+          ],
+          [
+            "***End of Report***",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| INVESTIGATION | RESULT VALUE | UNIT | REFERENCE RANGE |\n|---|---|---|---|\n| COMPLETE BLOOD COUNT (CBC) | | | |\n| HAEMOGLOBIN (HB) | 12.0 | gm/dl | 13.5 - 17.5 |\n| TOTAL COUNT | 6680 | Cells/cumm | 4000 - 11000 |\n| NEUTROPHILS | 79.1 | % | 35 - 66 |\n| LYMPHOCYTES | 12.1 | % | 24 - 44 |\n| MONOCYTES | 7.9 | % | 3 - 6 |\n| EOSINOPHILS | 0.6 | % | 0 - 6 |\n| BASOPHILS | 0.3 | % | 0 - 1 |\n| PLATELET COUNT | 1.80 | Lakhs/cumm | 1.5 - 4.5 |\n| RBC COUNT | 4.57 | mill/cumm | 4.5 - 5.9 |\n| PACKED CELL VOLUME(PCV) | 35.9 | % | 37 - 53 |\n| MCV | 78.6 | fl | 80 - 100 |\n| MCH | 26.3 | pg | 25 - 35 |\n| MCHC | 33.4 | g/dl | 32 - 36 |\n| RDW-CV | 12.2 | % | 11.5 - 14 |\n| MEAN PLATELET VOLUME(MPV) | 10.9 | fL | 6.5 - 12 |\n| ***End of Report*** | | | |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "29": {
+    "page_number": 29,
+    "heading": null,
+    "body_markdown": "HAEMATOLOGY\nCOMPLETE BLOOD COUNT\nHaemoglobin (Automated/Blood) 11.4 gm/dL 13.0 - 17.0\nTotal WBC Count (Automated/Blood) 7160 Cells/cmm 4000 - 11000\n\nDifferential Count (DC)\nNeutrophils 78 % 42 - 72\nLymphocytes 17 % 20 - 50\nEosinophils 1 % 00 - 06\nMonocytes 4 % 02 - 10\nBasophil 00 % 00 - 01\nPacked Cell Volume - PCV (Automated/Blood) 32.8 % 35 - 48\nRBC Count - (Red Blood Cell) (Automated/Blood) 4.25 Million/cmm 4.0 - 5.5\nMean Corpuscular Volume - MCV 77.2 fL 80.0 - 100.0\nMean Corpuscular Hemoglobin - MCH 26.8 pg 27.0 - 32.0\nMean Corpuscular Hemoglobin Concentration - MCHC 34.8 gm/dL 31.0 - 35.0\nPlatelet Count (Automated/Blood) 2.56 Lakhs/cmm 1.40 - 4.50\n\nBIOCHEMISTRY\nGlycosylated Hemoglobin - HbA1c\nMean Blood Glucose 352.2 mg/dL\n\nSEROLOGY\nCRP - (C-Reactive Protein) (Immunoturbidimetry/Serum) 88.23 mg/L\nNew Born\n0 days :Less than 0.6 mg/l\n1 day :Less than 3.2 mg/l\n7 Days :Less than 1.6 mg/l\nAdults :Less than 5.0 mg/\n\nWidal Test - Slide Method\nSalmonella typhi \"O\" Positive 1:160 Dilutions\nSalmonella typhi \"H\" Positive 1:80 Dilutions\nSalmonella paratyphi \"AH\" Negative 1: 20 Dilutions\nSalmonella paratyphi \"BH\" Negative 1: 20 Dilutions\n\nNote : 1. Titres 1:80 and above of \"O\" antigen & 1:80 and above of \"H\" antigen are significant\n2. Rising titres are significant",
+    "tables": [
+      {
+        "caption": null,
+        "columns": [
+          "TEST DESCRIPTION",
+          "RESULT",
+          "UOM",
+          "BIOLOGICAL REFERENCE RANGE"
+        ],
+        "rows": [
+          [
+            "Haemoglobin (Automated/Blood)",
+            "11.4",
+            "gm/dL",
+            "13.0 - 17.0"
+          ],
+          [
+            "Total WBC Count (Automated/Blood)",
+            "7160",
+            "Cells/cmm",
+            "4000 - 11000"
+          ],
+          [
+            "Neutrophils",
+            "78",
+            "%",
+            "42 - 72"
+          ],
+          [
+            "Lymphocytes",
+            "17",
+            "%",
+            "20 - 50"
+          ],
+          [
+            "Eosinophils",
+            "1",
+            "%",
+            "00 - 06"
+          ],
+          [
+            "Monocytes",
+            "4",
+            "%",
+            "02 - 10"
+          ],
+          [
+            "Basophil",
+            "00",
+            "%",
+            "00 - 01"
+          ],
+          [
+            "Packed Cell Volume - PCV (Automated/Blood)",
+            "32.8",
+            "%",
+            "35 - 48"
+          ],
+          [
+            "RBC Count - (Red Blood Cell) (Automated/Blood)",
+            "4.25",
+            "Million/cmm",
+            "4.0 - 5.5"
+          ],
+          [
+            "Mean Corpuscular Volume - MCV",
+            "77.2",
+            "fL",
+            "80.0 - 100.0"
+          ],
+          [
+            "Mean Corpuscular Hemoglobin - MCH",
+            "26.8",
+            "pg",
+            "27.0 - 32.0"
+          ],
+          [
+            "Mean Corpuscular Hemoglobin Concentration - MCHC",
+            "34.8",
+            "gm/dL",
+            "31.0 - 35.0"
+          ],
+          [
+            "Platelet Count (Automated/Blood)",
+            "2.56",
+            "Lakhs/cmm",
+            "1.40 - 4.50"
+          ],
+          [
+            "Mean Blood Glucose",
+            "352.2",
+            "mg/dL",
+            ""
+          ],
+          [
+            "CRP - (C-Reactive Protein) (Immunoturbidimetry/Serum)",
+            "88.23",
+            "mg/L",
+            ""
+          ],
+          [
+            "Salmonella typhi \"O\"",
+            "Positive 1:160 Dilutions",
+            "",
+            ""
+          ],
+          [
+            "Salmonella typhi \"H\"",
+            "Positive 1:80 Dilutions",
+            "",
+            ""
+          ],
+          [
+            "Salmonella paratyphi \"AH\"",
+            "Negative 1: 20 Dilutions",
+            "",
+            ""
+          ],
+          [
+            "Salmonella paratyphi \"BH\"",
+            "Negative 1: 20 Dilutions",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| TEST DESCRIPTION | RESULT | UOM | BIOLOGICAL REFERENCE RANGE |\n|---|---|---|---|\n| Haemoglobin (Automated/Blood) | 11.4 | gm/dL | 13.0 - 17.0 |\n| Total WBC Count (Automated/Blood) | 7160 | Cells/cmm | 4000 - 11000 |\n| Neutrophils | 78 | % | 42 - 72 |\n| Lymphocytes | 17 | % | 20 - 50 |\n| Eosinophils | 1 | % | 00 - 06 |\n| Monocytes | 4 | % | 02 - 10 |\n| Basophil | 00 | % | 00 - 01 |\n| Packed Cell Volume - PCV (Automated/Blood) | 32.8 | % | 35 - 48 |\n| RBC Count - (Red Blood Cell) (Automated/Blood) | 4.25 | Million/cmm | 4.0 - 5.5 |\n| Mean Corpuscular Volume - MCV | 77.2 | fL | 80.0 - 100.0 |\n| Mean Corpuscular Hemoglobin - MCH | 26.8 | pg | 27.0 - 32.0 |\n| Mean Corpuscular Hemoglobin Concentration - MCHC | 34.8 | gm/dL | 31.0 - 35.0 |\n| Platelet Count (Automated/Blood) | 2.56 | Lakhs/cmm | 1.40 - 4.50 |\n| Mean Blood Glucose | 352.2 | mg/dL | |\n| CRP - (C-Reactive Protein) (Immunoturbidimetry/Serum) | 88.23 | mg/L | |\n| Salmonella typhi \"O\" | Positive 1:160 Dilutions | | |\n| Salmonella typhi \"H\" | Positive 1:80 Dilutions | | |\n| Salmonella paratyphi \"AH\" | Negative 1: 20 Dilutions | | |\n| Salmonella paratyphi \"BH\" | Negative 1: 20 Dilutions | | |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "30": {
+    "page_number": 30,
+    "heading": "USG ABDOMEN & PELVIS [BEDSIDE]",
+    "body_markdown": "Liver (17cm) is enlarged in size and shows diffuse grade I fatty infiltration. No focal lesion detected to the extent imaged. No IHBR / EHBR dilatation. CBD is not dilated.\n\nGall bladder is well distended and has normal wall thickness. Shows a conglomerated calculus measuring 13mm. No evidence of pericholecystic fat stranding at the time of scan.\n\nSpleen (ucm span) is normal in size and echotexture. No focal lesion detected to the extent imaged.\n\nPancreas - Visualized part of pancreas is normal in size and echotexture.\n\nBoth kidneys are mildly bulky in size. Normal in shape, position and echotexture. Corticomedullary differentiation is maintained. No focal mass detected to the extent imaged. Right kidney measures: 12.0cm. No dilatation of pelvicalyceal system in the present study. No calculi seen to the extent imaged. Left kidney measures: 12.3cm. No dilatation of pelvicalyceal system in the present study. No calculi seen to the extent imaged.\n\nHRUSG reveals, no significant mass formation / collection to the extent imaged.\n\nUrinary bladder is empty. Foley's bulb in situ.\n\nProstate: Suboptimal.\n\nMinimal ascites. Minimal right pleural effusion noted with underlying subsegmental lung consolidation.\n\nIMPRESSION:\n\n- Mild hepatomegaly with grade I fatty infiltration.\n- Cholelithiasis without cholecystitis.\n- Mildly bulky bilateral kidneys. Suggested RFT correlation towards pyelonephritis.\n- Minimal ascites.\n- Minimal right pleural effusion with underlying subsegmental lung consolidation.",
+    "tables": [],
+    "images": [
+      {
+        "bbox_xyxy": [
+          0,
+          0,
+          1000,
+          300
+        ],
+        "kind": "ecg",
+        "description": "A 12-lead ECG tracing printed on GE MAC2000 machine, showing standard limb leads and precordial leads with calibration markers."
+      }
+    ],
+    "extraction_error": null
+  },
+  "31": {
+    "page_number": 31,
+    "heading": "CLINICAL PATHOLOGY REPORT",
+    "body_markdown": "INVESTIGATION\tRESULT VALUE\tUNIT\tREFERENCE RANGE\n\nURINE ROUTINE\nPhysical Examination\nURINE PH\t5.5\nCOLOUR\tYELLOW\nAPPEARANCE\tTURBID\nSPECIFIC GRAVITY\t1.025\nChemical Examination\nURINE ALBUMIN\tPRESENT ++\nSUGAR\tPRESENT 1.0%\nKETONE BODIES\tPRESENT +++\nBILE SALT\tPRESENT\nBILE PIGMENT\tPRESENT\nMicroscopic Examination\nPUS CELLS\t3-4/hpf\nEPITHELIAL CELLS\t2-3/hpf\nRBC\"S\t2-3/hpf\nNITRITE\tABSENT\nBACTERIA\tABSENT\n\nImpression: GRANULAR CAST PRESENT\n\n***End of Report***\n\nPlease correlate laboratory results clinically. Contact laboratory for any clarification. All results are sample specific.",
+    "tables": [
+      {
+        "caption": "CLINICAL PATHOLOGY REPORT",
+        "columns": [
+          "INVESTIGATION",
+          "RESULT VALUE",
+          "UNIT",
+          "REFERENCE RANGE"
+        ],
+        "rows": [
+          [
+            "URINE ROUTINE",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Physical Examination",
+            "",
+            "",
+            ""
+          ],
+          [
+            "URINE PH",
+            "5.5",
+            "",
+            ""
+          ],
+          [
+            "COLOUR",
+            "YELLOW",
+            "",
+            ""
+          ],
+          [
+            "APPEARANCE",
+            "TURBID",
+            "",
+            ""
+          ],
+          [
+            "SPECIFIC GRAVITY",
+            "1.025",
+            "",
+            ""
+          ],
+          [
+            "Chemical Examination",
+            "",
+            "",
+            ""
+          ],
+          [
+            "URINE ALBUMIN",
+            "PRESENT ++",
+            "",
+            ""
+          ],
+          [
+            "SUGAR",
+            "PRESENT 1.0%",
+            "",
+            ""
+          ],
+          [
+            "KETONE BODIES",
+            "PRESENT +++",
+            "",
+            ""
+          ],
+          [
+            "BILE SALT",
+            "PRESENT",
+            "",
+            ""
+          ],
+          [
+            "BILE PIGMENT",
+            "PRESENT",
+            "",
+            ""
+          ],
+          [
+            "Microscopic Examination",
+            "",
+            "",
+            ""
+          ],
+          [
+            "PUS CELLS",
+            "3-4/hpf",
+            "",
+            ""
+          ],
+          [
+            "EPITHELIAL CELLS",
+            "2-3/hpf",
+            "",
+            ""
+          ],
+          [
+            "RBC\"S",
+            "2-3/hpf",
+            "",
+            ""
+          ],
+          [
+            "NITRITE",
+            "ABSENT",
+            "",
+            ""
+          ],
+          [
+            "BACTERIA",
+            "ABSENT",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| INVESTIGATION | RESULT VALUE | UNIT | REFERENCE RANGE |\n|---|---|---|---|\n| URINE ROUTINE |  |  |  |\n| Physical Examination |  |  |  |\n| URINE PH | 5.5 |  |  |\n| COLOUR | YELLOW |  |  |\n| APPEARANCE | TURBID |  |  |\n| SPECIFIC GRAVITY | 1.025 |  |  |\n| Chemical Examination |  |  |  |\n| URINE ALBUMIN | PRESENT ++ |  |  |\n| SUGAR | PRESENT 1.0% |  |  |\n| KETONE BODIES | PRESENT +++ |  |  |\n| BILE SALT | PRESENT |  |  |\n| BILE PIGMENT | PRESENT |  |  |\n| Microscopic Examination |  |  |  |\n| PUS CELLS | 3-4/hpf |  |  |\n| EPITHELIAL CELLS | 2-3/hpf |  |  |\n| RBC\"S | 2-3/hpf |  |  |\n| NITRITE | ABSENT |  |  |\n| BACTERIA | ABSENT |  |  |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "32": {
+    "page_number": 32,
+    "heading": "ADULT TRANS-THORACIC ECHO REPORT",
+    "body_markdown": "PATIENT NAME: <REDACTED>\nREF. DOCTOR : <REDACTED>\n\n**FINDINGS**\n\n**ATRIA**\nLEFT ATRIUM : Normal\nRIGHT ATRIUM : Normal\n\n**ATRIOVENTRICULAR VALVES**\nMITRAL VALVE : Normal\nTRICUSPID VALVE : Normal\n\n**VENTRICLES**\nLEFT VENTRICLE : Normal\nRIGHT VENTRICLE : Normal\n\n**SEPTAE**\nINTERATRIAL SEPTUM : Intact\nINTERVENTRICULAR SEPTUM : Intact\n\n**SEMILUNAR VALVES**\nAORTIC VALVE : Normal\nPULMONARY VALVE : Normal",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "33": {
+    "page_number": 33,
+    "heading": "DOPPLER",
+    "body_markdown": "PDA : No\nPERICARDIUM : No Pericardial Effusion\nTHROMBUS / VEGETATION : Nil\n\nDOPPLER\n\nVALVES\nMITRAL : E&A-FUSED\nTRICUSPID : 0.6 m/sec\nAORTIC : 1.4m/sec\nPULMONARY : 0.8 m/sec\n\nM MODE\nAO : 22mm\nLA : 28mm\nLVIDd : 38mm\nLVIDs : 25mm\nLVEF : 60%\nIVSd : 10mm\nPWd : 10mm\nFS : 30%\nEDV : ml\nESV : ml\nTAPSE : 18mm\n\nOTHER : Sinus Tachycardia {HR-149bpm}\nIVC-12/6 mm, Normal Collapsing\n\nWALLMOTION ABNORMALITIES : NO DEFINITE RWMA\n\nFINAL DIAGNOSIS :\n* NO DEFINITE RWMA\n* NORMAL LV SYSTOLIC FUNCTION\n* LVEF-60%\n* AR/MR-TRIVIAL\n* TR-MILD\n* NO CLOT / VEGETATION\n\n---\n\nBIOCHEMISTRY REPORT\n\nINVESTIGATION : SERUM CREATININE\nRESULT VALUE : 1.07\nUNIT : mg/dL\nREFERENCE RANGE : 0.7 - 1.4\n\n***End of Report***\n\nPlease correlate laboratory results clinically. Contact laboratory for any clarification. All results are sample specific.",
+    "tables": [
+      {
+        "caption": "DOPPLER",
+        "columns": [
+          "VALVES",
+          "PEAK VELOCITY",
+          "PEAK GRADIENT",
+          "REMARKS"
+        ],
+        "rows": [
+          [
+            "MITRAL",
+            "E&A-FUSED",
+            "-",
+            "MR-Trivial"
+          ],
+          [
+            "TRICUSPID",
+            "0.6 m/sec",
+            "TR Gradient -28mmHg",
+            "TR- Mild"
+          ],
+          [
+            "AORTIC",
+            "1.4m/sec",
+            "7 mmHg",
+            "AR-Trivial"
+          ],
+          [
+            "PULMONARY",
+            "0.8 m/sec",
+            "2 mmHg",
+            ""
+          ]
+        ],
+        "markdown": "| VALVES | PEAK VELOCITY | PEAK GRADIENT | REMARKS |\n|---|---|---|---|\n| MITRAL | E&A-FUSED | - | MR-Trivial |\n| TRICUSPID | 0.6 m/sec | TR Gradient -28mmHg | TR- Mild |\n| AORTIC | 1.4m/sec | 7 mmHg | AR-Trivial |\n| PULMONARY | 0.8 m/sec | 2 mmHg | |"
+      },
+      {
+        "caption": "M MODE",
+        "columns": [
+          "Parameter",
+          "Value",
+          "Parameter",
+          "Value"
+        ],
+        "rows": [
+          [
+            "AO",
+            "22mm",
+            "LVIDd",
+            "38mm"
+          ],
+          [
+            "LA",
+            "28mm",
+            "LVIDs",
+            "25mm"
+          ],
+          [
+            "",
+            "",
+            "LVEF",
+            "60%"
+          ],
+          [
+            "IVSd",
+            "10mm",
+            "PWd",
+            "10mm"
+          ],
+          [
+            "FS",
+            "30%",
+            "EDV",
+            "ml"
+          ],
+          [
+            "",
+            "",
+            "ESV",
+            "ml"
+          ],
+          [
+            "TAPSE",
+            "18mm",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| Parameter | Value | Parameter | Value |\n|---|---|---|---|\n| AO | 22mm | LVIDd | 38mm |\n| LA | 28mm | LVIDs | 25mm |\n| | | LVEF | 60% |\n| IVSd | 10mm | PWd | 10mm |\n| FS | 30% | EDV | ml |\n| | | ESV | ml |\n| TAPSE | 18mm | | |"
+      },
+      {
+        "caption": "BIOCHEMISTRY REPORT",
+        "columns": [
+          "INVESTIGATION",
+          "RESULT VALUE",
+          "UNIT",
+          "REFERENCE RANGE"
+        ],
+        "rows": [
+          [
+            "SERUM CREATININE",
+            "1.07",
+            "mg/dL",
+            "0.7 - 1.4"
+          ]
+        ],
+        "markdown": "| INVESTIGATION | RESULT VALUE | UNIT | REFERENCE RANGE |\n|---|---|---|---|\n| SERUM CREATININE | 1.07 | mg/dL | 0.7 - 1.4 |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "34": {
+    "page_number": 34,
+    "heading": "HAEMATOLOGY REPORT",
+    "body_markdown": "COMPLETE BLOOD COUNT (CBC)\nHAEMOGLOBIN (HB)\nTOTAL COUNT\nNEUTROPHILS\nLYMPHOCYTES\nMONOCYTES\nEOSINOPHILS\nBASOPHILS\nPLATELET COUNT\nRBC COUNT\nPACKED CELL VOLUME(PCV)\nMCV\nMCH\nMCHC\nRDW-CV\nMEAN PLATELET Volume(MPV)\n\nImpression: MANUAL PLATELET COUNT DONE.\n\n***End of Report***\n\nPlease correlate laboratory results clinically. Contact laboratory for any clarification. All results are sample specific.",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "35": {
+    "page_number": 35,
+    "heading": null,
+    "body_markdown": "SUPER SPECIALITY HOSPITAL\n\nSUPER SPECIALITY HOSPITAL\n\nSUPER SPECIALITY HOSPITAL\n\nHg\n\nEDV\nESV\nTAPS\n\nCardiologist",
+    "tables": [],
+    "images": [
+      {
+        "bbox_xyxy": [
+          78,
+          73,
+          622,
+          425
+        ],
+        "kind": "photo",
+        "description": "Echocardiogram ultrasound image showing a cardiac view with measurement calipers, from a super speciality hospital."
+      },
+      {
+        "bbox_xyxy": [
+          78,
+          461,
+          598,
+          730
+        ],
+        "kind": "photo",
+        "description": "Echocardiogram with M-mode tracing and associated measurements including dimensions and Doppler values."
+      },
+      {
+        "bbox_xyxy": [
+          78,
+          767,
+          575,
+          996
+        ],
+        "kind": "photo",
+        "description": "Echocardiogram with spectral Doppler waveform display showing velocity-time integral measurements."
+      }
+    ],
+    "extraction_error": null
+  },
+  "36": {
+    "page_number": 36,
+    "heading": "T ARTERIES",
+    "body_markdown": "Normal\n\nAORTIC ARCH\n\nADING AORTA : Normal\n\nPULMONARY ARTERY : Normal\n\n: No\n\nCARDIUM : No Pericardial Effusion\n\nTHROMBUS / VEGETATION : Nil\n\nDOPPLER\n\nM MODE\n\nAO :22mm\nLA :28mm\n\nOTHER : Sinus Tachycardia {HR-149bpm}\nIVC-12/6 mm, Normal Collapsing\n\nWALLMOTION ABNORMALITIES : NO DEFINITE RWMA\n\nFINAL DIAGNOSIS :\n* NO DEFINITE RWMA\n* NORMAL LV SYSTOLIC FUNCTION\n* LVEF-60%\n* AR/MR-TRIVIAL\n* TR-MILD\n* NO CLOT / VEGETATION\n\nDONE BY :Sourav Krishna J (Bsc.CCT)",
+    "tables": [
+      {
+        "caption": null,
+        "columns": [
+          "VALVES",
+          "PEAK VELOCITY",
+          "PEAK GRADIENT",
+          "REMARKS"
+        ],
+        "rows": [
+          [
+            "MITRAL",
+            "E&A-FUSED",
+            "-",
+            "MR-Trivial"
+          ],
+          [
+            "TRICUSPID",
+            "0.6 m/sec",
+            "TR Gradient -28mmHg",
+            "TR- Mild"
+          ],
+          [
+            "AORTIC",
+            "1.4m/sec",
+            "7 mmHg",
+            "AR-Trivial"
+          ],
+          [
+            "PULMONARY",
+            "0.8 m/sec",
+            "2 mmHg",
+            ""
+          ]
+        ],
+        "markdown": "| VALVES | PEAK VELOCITY | PEAK GRADIENT | REMARKS |\n|---|---|---|---|\n| MITRAL | E&A-FUSED | - | MR-Trivial |\n| TRICUSPID | 0.6 m/sec | TR Gradient -28mmHg | TR- Mild |\n| AORTIC | 1.4m/sec | 7 mmHg | AR-Trivial |\n| PULMONARY | 0.8 m/sec | 2 mmHg | |"
+      },
+      {
+        "caption": null,
+        "columns": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "AO :22mm",
+            "LVIDd :38mm",
+            "IVSd :10mm",
+            "EDV :  ml"
+          ],
+          [
+            "LA :28mm",
+            "LVIDs : 25mm",
+            "PWd: 10mm",
+            "ESV :  ml"
+          ],
+          [
+            "",
+            "LVEF :  60%",
+            "FS : 30%",
+            "TAPSE: 18mm"
+          ]
+        ],
+        "markdown": "|  |  |  |  |\n|---|---|---|---|\n| AO :22mm | LVIDd :38mm | IVSd :10mm | EDV :  ml |\n| LA :28mm | LVIDs : 25mm | PWd: 10mm | ESV :  ml |\n|  | LVEF :  60% | FS : 30% | TAPSE: 18mm |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "37": {
+    "page_number": 37,
+    "heading": "ICU-CHART",
+    "body_markdown": "Date: 26/03/2020\nWeight (kg): <REDACTED>\nPOD: <REDACTED>\nBlood Group: <REDACTED>\nAllergies: <REDACTED>\nHbA1c: <REDACTED>\nECHO: <REDACTED>\nECG: <REDACTED>\nCULTURE REPORT: <REDACTED>\nURINE: <REDACTED>\nCT: <REDACTED>\n\nR/O Uncontrolled T2DM, DL, Hypothyroidism\n\nINJ MEROPENEM 1g IV TDS\nINJ PANTOPRAZOLE 40mg IV OD\nINJ FRUSEMIDE 40mg IV OD\nINJ SOLUMEDROL 1g IV OD\nINJ HUMAN ACTRAPID 10units IV QID\nINJ LANTUS 100 units SC OD\nINJ H ACTRAPID 4U SC TDS\nT DOLO 650mg PO TDS\n\nICU Care Plan:\nDr. <UNREADABLE>\n- ABG\n- Follow up sugars\n- GCS monitoring & chart\n- SpO2 monitoring\n- Input output chart\n- Chest physiotherapy\n- Inj. Insulin\n- ? Shift to ward, c/o\n\nFASTHUGSABID\n\nReferral Advice:\n\nPatient Briefing Note:\nFamily updated\n\nDiet: orally soft diet\nNGT/RT @ 1500 ml/24hrs",
+    "tables": [
+      {
+        "caption": null,
+        "columns": [
+          "Time",
+          "Drug",
+          "Dose",
+          "Route",
+          "Frequency",
+          "Date",
+          "Time Started",
+          "Time Stopped",
+          "Remarks"
+        ],
+        "rows": [
+          [
+            "",
+            "INJ MEROPENEM",
+            "1g",
+            "IV",
+            "TDS",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "INJ PANTOPRAZOLE",
+            "40mg",
+            "IV",
+            "OD",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "INJ FRUSEMIDE",
+            "40mg",
+            "IV",
+            "OD",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "INJ SOLUMEDROL",
+            "1g",
+            "IV",
+            "OD",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "INJ HUMAN ACTRAPID",
+            "10units",
+            "IV",
+            "QID",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "INJ LANTUS",
+            "100",
+            "SC",
+            "OD",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "INJ H ACTRAPID",
+            "4U",
+            "SC",
+            "TDS",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "T DOLO",
+            "650mg",
+            "PO",
+            "TDS",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| Time | Drug | Dose | Route | Frequency | Date | Time Started | Time Stopped | Remarks |\n|---|---|---|---|---|---|---|---|---|\n|  | INJ MEROPENEM | 1g | IV | TDS |  |  |  |  |\n|  | INJ PANTOPRAZOLE | 40mg | IV | OD |  |  |  |  |\n|  | INJ FRUSEMIDE | 40mg | IV | OD |  |  |  |  |\n|  | INJ SOLUMEDROL | 1g | IV | OD |  |  |  |  |\n|  | INJ HUMAN ACTRAPID | 10units | IV | QID |  |  |  |  |\n|  | INJ LANTUS | 100 | SC | OD |  |  |  |  |\n|  | INJ H ACTRAPID | 4U | SC | TDS |  |  |  |  |\n|  | T DOLO | 650mg | PO | TDS |  |  |  |  |"
+      }
+    ],
+    "images": [
+      {
+        "bbox_xyxy": [
+          400,
+          300,
+          900,
+          800
+        ],
+        "kind": "chart",
+        "description": "Vital signs chart with blood pressure, pulse, and other physiological parameters plotted over time with blue shaded zones indicating normal ranges."
+      }
+    ],
+    "extraction_error": null
+  },
+  "38": {
+    "page_number": 38,
+    "heading": "ICU-CHART",
+    "body_markdown": "score\n\nDate: 26.02.26\nPOD:\nWeight:\nBlood Group:\nAllergies - No Known - Narc:\n\nDiagnosis: ?AP?\nUNCONTROLLED ?. DM\n\nECHO:\nEF:\nLV:\nCulture Report\nBLOOD 24.2.26 4:40pm\nURINE 24.2.26 4:40pm\n\n1. INJ. PANTOPRAZOLE 40mg IV OD 6am\n2. INJ. OMEGA 3 4ml IV OD 6am\n3. INJ. DEXAMETHASONE 4mg IV 8am\n4. INJ. SORBITOL 1gm IV TDS 6am\n5. INJ. HAPPY NERVE PLUS 1amp IV OD 6am\n6. T. ECOSPRIN 75mg PO OD 6am\n7. INJ. LASIX 40mg IV OD 6am\n8. INJ. METFORMIN 1gm IV OD 6am\n9. INJ. M. DEXORO 4% 55\n\nICU Care Plan:\n- S/O Chaudhary\n- Oral diet\n- CBG monitoring q 6h\n- If needed\n- Analgesic\n- ? Syp. & wound - dry dressing\n- Blood / Urine C/S\n\nReferral Advice:\n\nPatient Briefing Note:\n- Daily update\n\nIV FLUIDS:\nINJ. H. HARTMANN (500ml) @ 50ml/h\n\nBLOOD / BLOOD PRODUCT\n\nDate Time Type of Blood Product Blood Group Cross Matched By Issued By Time of Transfusion Volume Rate of Transfusion Time of Reaction Description Remarks\n\nDate Time Fluid (ml/hr) Rate Volume Balance\n\n1. INJ. HARTMANN @ 50ml/h\n2. DEXT. 5% @ 100ml/h",
+    "tables": [
+      {
+        "caption": null,
+        "columns": [
+          "Time",
+          "Drug",
+          "Dose",
+          "Route",
+          "Frequency",
+          "Time Given",
+          "Remarks"
+        ],
+        "rows": [
+          [
+            "",
+            "INJ. PANTOPRAZOLE",
+            "40mg",
+            "IV",
+            "OD",
+            "6am",
+            ""
+          ],
+          [
+            "",
+            "INJ. OMEGA 3",
+            "4ml",
+            "IV",
+            "OD",
+            "6am",
+            ""
+          ],
+          [
+            "",
+            "INJ. DEXAMETHASONE",
+            "4mg",
+            "IV",
+            "8am",
+            "",
+            ""
+          ],
+          [
+            "",
+            "INJ. SORBITOL",
+            "1gm",
+            "IV",
+            "TDS",
+            "6am",
+            ""
+          ],
+          [
+            "",
+            "INJ. HAPPY NERVE PLUS",
+            "1amp",
+            "IV",
+            "OD",
+            "6am",
+            ""
+          ],
+          [
+            "",
+            "T. ECOSPRIN",
+            "75mg",
+            "PO",
+            "OD",
+            "6am",
+            ""
+          ],
+          [
+            "",
+            "INJ. LASIX",
+            "40mg",
+            "IV",
+            "OD",
+            "6am",
+            ""
+          ],
+          [
+            "",
+            "INJ. METFORMIN",
+            "1gm",
+            "IV",
+            "OD",
+            "6am",
+            ""
+          ],
+          [
+            "",
+            "INJ. M. DEXORO",
+            "4%",
+            "55",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| Time | Drug | Dose | Route | Frequency | Time Given | Remarks |\n|---|---|---|---|---|---|---|\n| | INJ. PANTOPRAZOLE | 40mg | IV | OD | 6am | |\n| | INJ. OMEGA 3 | 4ml | IV | OD | 6am | |\n| | INJ. DEXAMETHASONE | 4mg | IV | 8am | | |\n| | INJ. SORBITOL | 1gm | IV | TDS | 6am | |\n| | INJ. HAPPY NERVE PLUS | 1amp | IV | OD | 6am | |\n| | T. ECOSPRIN | 75mg | PO | OD | 6am | |\n| | INJ. LASIX | 40mg | IV | OD | 6am | |\n| | INJ. METFORMIN | 1gm | IV | OD | 6am | |\n| | INJ. M. DEXORO | 4% | 55 | | | |"
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Date",
+          "Time",
+          "IV Fluid",
+          "Rate (ml/hr)",
+          "Volume",
+          "Balance"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "INJ. HARTMANN @ 50ml/h",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "DEXT. 5% @ 100ml/h",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| Date | Time | IV Fluid | Rate (ml/hr) | Volume | Balance |\n|---|---|---|---|---|---|\n| | | INJ. HARTMANN @ 50ml/h | | | |\n| | | DEXT. 5% @ 100ml/h | | | |"
+      }
+    ],
+    "images": [
+      {
+        "bbox_xyxy": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "kind": "chart",
+        "description": "ICU vital signs chart with continuous monitoring grid showing systolic/diastolic blood pressure, heart rate, and other physiological parameters plotted over time with blue shaded zones and multiple waveform lines."
+      }
+    ],
+    "extraction_error": null
+  },
+  "39": {
+    "page_number": 39,
+    "heading": "ICU-CHART",
+    "body_markdown": "",
+    "tables": [
+      {
+        "caption": null,
+        "columns": [
+          "",
+          "Date",
+          "Time",
+          "Medication/Fluid",
+          "Dose",
+          "Route",
+          "Frequency",
+          "Signature",
+          "Time Given",
+          "Remarks"
+        ],
+        "rows": [
+          [
+            "1",
+            "PANTOPRAZOLE",
+            "",
+            "40mg",
+            "IV",
+            "OD",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2",
+            "EMESET",
+            "",
+            "4mg",
+            "IV",
+            "TDS",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3",
+            "LEVOPRONE - 25",
+            "",
+            "1.5gm",
+            "IV",
+            "TDS",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4",
+            "STUGIL",
+            "",
+            "1gm",
+            "IV",
+            "BD",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "5",
+            "HAPPY NOSE NAS",
+            "",
+            "1Amp",
+            "IV",
+            "BD",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "6",
+            "DOLO",
+            "",
+            "6.5gm",
+            "IV",
+            "TDS",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Date",
+          "Time",
+          "Investigation",
+          "Result",
+          "Signature"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "INJ. H. ACIDOPHILUS",
+            "5.0g",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Date",
+          "Time",
+          "Drug",
+          "Dose",
+          "Route",
+          "Frequency",
+          "Signature",
+          "Time",
+          "Remarks"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "Sodium Bicarbonate",
+            "25mg",
+            "IV",
+            "BD",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Date",
+          "Time",
+          "Blood Product",
+          "Type",
+          "Volume",
+          "Started By",
+          "Time Started",
+          "Time Completed",
+          "Remarks"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Date",
+          "Time",
+          "Fluid/Blood",
+          "Type",
+          "Volume",
+          "Rate",
+          "Remarks"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "INJ. HUMAN ALBUMIN 20% (50ml)",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Time",
+          "Temp",
+          "Pulse",
+          "Resp",
+          "BP",
+          "SpO2",
+          "CVP",
+          "GCS",
+          "Pain Score",
+          "Sedation Score",
+          "Other"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Time",
+          "Urine",
+          "NG/Drain",
+          "Stool",
+          "Vomitus",
+          "Other"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Time",
+          "Input",
+          "Output",
+          "Balance"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Time",
+          "ABG",
+          "Electrolytes",
+          "LFT",
+          "RFT",
+          "Coagulation",
+          "Other"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Time",
+          "Ventilator Mode",
+          "FiO2",
+          "PEEP",
+          "TV",
+          "RR",
+          "PIP",
+          "Plateau",
+          "Compliance",
+          "Other"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Time",
+          "Sedation",
+          "Analgesia",
+          "Neuromuscular Blocker",
+          "Other"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Time",
+          "Vasoactive Drug",
+          "Dose",
+          "Rate",
+          "BP Response"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Time",
+          "Insulin",
+          "Dose",
+          "Blood Glucose"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Time",
+          "Feeding",
+          "Type",
+          "Volume",
+          "Tolerance"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Time",
+          "Position",
+          "Pressure Area Care",
+          "DVT Prophylaxis",
+          "Other"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Time",
+          "Physiotherapy",
+          "Chest",
+          "Limb",
+          "Other"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Time",
+          "Procedure",
+          "Done By",
+          "Remarks"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Time",
+          "Event",
+          "Details",
+          "Action Taken"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Time",
+          "Doctor's Notes"
+        ],
+        "rows": [
+          [
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Time",
+          "Nurse's Notes"
+        ],
+        "rows": [
+          [
+            "",
+            ""
+          ]
+        ],
+        "markdown": ""
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "40": {
+    "page_number": 40,
+    "heading": "BIOCHEMISTRY REPORT",
+    "body_markdown": "INVESTIGATION\nRESULT VALUE\nUNIT\nREFERENCE RANGE\n\nBIOCHEMISTRY REPORT\n\nSERUM CREATININE\n1.04\nmg/dL\n0.7 - 1.4\n\n***End of Report***\n\nPlease correlate laboratory results clinically. Contact laboratory for any clarification. All results are sample specific.\n\nHAEMATOLOGY REPORT\n\nCOMPLETE BLOOD COUNT (CBC)\nHAEMOGLOBIN (HB)\nTOTAL COUNT\nNEUTROPHILS\nLYMPHOCYTES\nMONOCYTES\nEOSINOPHILS\nBASOPHILS\nPLATELET COUNT\nRBC COUNT\nPACKED CELL VOLUME(PCV)\nMCV\nMCH\nMCHC\nRDW-CV\nMEAN PLATELET VOLUME(MPV)\n\n***End of Report***\n\nPlease correlate laboratory results clinically. Contact laboratory for any clarification. All results are sample specific.",
+    "tables": [
+      {
+        "caption": "BIOCHEMISTRY REPORT",
+        "columns": [
+          "INVESTIGATION",
+          "RESULT VALUE",
+          "UNIT",
+          "REFERENCE RANGE"
+        ],
+        "rows": [
+          [
+            "SERUM CREATININE",
+            "1.04",
+            "mg/dL",
+            "0.7 - 1.4"
+          ]
+        ],
+        "markdown": "| INVESTIGATION | RESULT VALUE | UNIT | REFERENCE RANGE |\n|---|---|---|---|\n| SERUM CREATININE | 1.04 | mg/dL | 0.7 - 1.4 |"
+      },
+      {
+        "caption": "HAEMATOLOGY REPORT",
+        "columns": [
+          "INVESTIGATION",
+          "RESULT VALUE",
+          "UNIT",
+          "REFERENCE RANGE"
+        ],
+        "rows": [
+          [
+            "COMPLETE BLOOD COUNT (CBC)",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HAEMOGLOBIN (HB)",
+            "10.7",
+            "gm/dl",
+            "13.5 - 17.5"
+          ],
+          [
+            "TOTAL COUNT",
+            "11560",
+            "Cells/cumm",
+            "4000 - 11000"
+          ],
+          [
+            "NEUTROPHILS",
+            "83.9",
+            "%",
+            "35 - 66"
+          ],
+          [
+            "LYMPHOCYTES",
+            "9.2",
+            "%",
+            "24 - 44"
+          ],
+          [
+            "MONOCYTES",
+            "6.4",
+            "%",
+            "3 - 6"
+          ],
+          [
+            "EOSINOPHILS",
+            "0.3",
+            "%",
+            "0 - 6"
+          ],
+          [
+            "BASOPHILS",
+            "0.2",
+            "%",
+            "0 - 1"
+          ],
+          [
+            "PLATELET COUNT",
+            "1.60",
+            "Lakhs/cumm",
+            "1.5 - 4.5"
+          ],
+          [
+            "RBC COUNT",
+            "4.13",
+            "mill/cumm",
+            "4.5 - 5.9"
+          ],
+          [
+            "PACKED CELL VOLUME(PCV)",
+            "32.4",
+            "%",
+            "37 - 53"
+          ],
+          [
+            "MCV",
+            "78.5",
+            "fl",
+            "80 - 100"
+          ],
+          [
+            "MCH",
+            "25.9",
+            "pg",
+            "25 - 35"
+          ],
+          [
+            "MCHC",
+            "33.0",
+            "g/dl",
+            "32 - 36"
+          ],
+          [
+            "RDW-CV",
+            "13.2",
+            "%",
+            "11.5 - 14"
+          ],
+          [
+            "MEAN PLATELET VOLUME(MPV)",
+            "10.6",
+            "fL",
+            "6.5 - 12"
+          ]
+        ],
+        "markdown": "| INVESTIGATION | RESULT VALUE | UNIT | REFERENCE RANGE |\n|---|---|---|---|\n| COMPLETE BLOOD COUNT (CBC) | | | |\n| HAEMOGLOBIN (HB) | 10.7 | gm/dl | 13.5 - 17.5 |\n| TOTAL COUNT | 11560 | Cells/cumm | 4000 - 11000 |\n| NEUTROPHILS | 83.9 | % | 35 - 66 |\n| LYMPHOCYTES | 9.2 | % | 24 - 44 |\n| MONOCYTES | 6.4 | % | 3 - 6 |\n| EOSINOPHILS | 0.3 | % | 0 - 6 |\n| BASOPHILS | 0.2 | % | 0 - 1 |\n| PLATELET COUNT | 1.60 | Lakhs/cumm | 1.5 - 4.5 |\n| RBC COUNT | 4.13 | mill/cumm | 4.5 - 5.9 |\n| PACKED CELL VOLUME(PCV) | 32.4 | % | 37 - 53 |\n| MCV | 78.5 | fl | 80 - 100 |\n| MCH | 25.9 | pg | 25 - 35 |\n| MCHC | 33.0 | g/dl | 32 - 36 |\n| RDW-CV | 13.2 | % | 11.5 - 14 |\n| MEAN PLATELET VOLUME(MPV) | 10.6 | fL | 6.5 - 12 |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "41": {
+    "page_number": 41,
+    "heading": "C. T. KUB (PLAIN)",
+    "body_markdown": "Clinical data: Uncontrolled T2 DM\n\n**Protocol:**\nPlain axial CT scan of the KUB region.\nReformatted coronal and sagittal MPR images.\n\n**The Study Reveals**\n\n- **Kidneys:**\n  - Bilateral perinephric fat plane stranding noted.\n  - Both kidneys are mildly bulky in size\n    - Right kidney measures ~ 12.3 x 6.4 x 6.5 cm. No evidence of hydroureteronephrosis. No calculus seen.\n    - Left kidney measures ~ 12.0 x 6.0 x 6.1 cm. No evidence of hydroureteronephrosis. Tiny 1-2 mm calculus noted in the lower pole (496 HU)\n  - Mild bilateral anterior pararenal (Gerota's), posterior pararenal (Zuckerkandl's) and lateral conal fascial thickening noted.\n  - No demonstrable calculus in the region of ureters on either side.\n- Urinary bladder is partially distended. Foley's bulb noted in situ.\n- The visualized portions of the spleen appears normal.\n- Liver is enlarged in size (20.0 cm).\n- Conglomerated calculus noted in the neck of gall bladder, measuring ~ 1.4 cm.\n- Survey of pancreas the of the covered bowel loops grossly appears unremarkable.\n- Minimal ascites noted.\n- Bilateral mild pleural effusion with underlying subsegmental lung consolidation noted.\n\n---\n\n**IMPRESSION**\n\nBoth kidneys are mildly bulky in size with perinephric fat plane stranding and Mild bilateral anterior pararenal (Gerota's), posterior pararenal (Zuckerkandl's) and lateral conal fascial thickening\n→Features likely suggestive of acute pyelonephritis. Suggested contrast study for further evaluation.\n\n- Tiny left renal calyceal calculus.\n- Hepatomegaly\n- Cholelithiasis without cholecystitis.\n- Minimal ascites.\n- Bilateral mild pleural effusion with underlying subsegmental lung consolidation.\n\n---\n\n**SAMPLE: URINE FOR CULTURE AND SENSITIVITY**\n\n**REPORT:** NO SIGNIFICANT BACTERIURIA.\nColony count: Less Than 10,000 CFU/ML\n—End of Report—",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "42": {
+    "page_number": 42,
+    "heading": "DRUG CHART (1)",
+    "body_markdown": "DRUGS IN ONLY CAPITAL LETTERS & SIGNED BY DOCTOR\n\nAllergies (if any): not known\n\nDiagnosis: T2DM, AFI\n\nWeight: 71 kg\n\nRegular Prescription\n\nDrug: INJ MEROMAC.\nDose: 1gm.\nRoute: IV\nFreq: 1-1-1\nDate: 28/2/26\nDoctor's signature: -\n\n28/2/26: 9am, 1APM\n1/3/26: 6am, 2pm, 10PM\n9/3/26: 6am, 2pm\n\nDrug: INJ PAN\nDose: 40mg\nRoute: IV\nFreq: 1-0-0\nDate: 28/2/26\nDoctor's signature: -\n\n28/2/26: 6am\n1/3/26: 6am\n9/3/26: 6am\n\nDrug: INJ MESET\nDose: 4mg\nRoute: IV\nFreq: 1-1-1\nDate: 28/2/26\nDoctor's signature: -\n\n28/2/26: 2pm, 10PM\n1/3/26: 6pm, 2pm\n9/3/26: 6am, 2pm",
+    "tables": [
+      {
+        "caption": "DRUG CHART (1)",
+        "columns": [
+          "Field",
+          "Value",
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "rows": [
+          [
+            "Allergies (if any)",
+            "not known",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Diagnosis",
+            "T2DM, AFI",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Weight",
+            "71 kg",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Drug",
+            "INJ MEROMAC.",
+            "28/2/26",
+            "1/3/26",
+            "9/3/26",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "9am",
+            "6am",
+            "6am",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Dose",
+            "1gm.",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Route",
+            "IV",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Freq",
+            "1-1-1",
+            "1APM",
+            "2pm",
+            "2pm",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Date",
+            "28/2/26",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Doctor's signature",
+            "-",
+            "",
+            "10PM",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Drug",
+            "INJ PAN",
+            "28/2/26",
+            "1/3/26",
+            "9/3/26",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "6am",
+            "6am",
+            "6am",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Dose",
+            "40mg",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Route",
+            "IV",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Freq",
+            "1-0-0",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Date",
+            "28/2/26",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Doctor's signature",
+            "-",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Drug",
+            "INJ MESET",
+            "28/2/26",
+            "1/3/26",
+            "9/3/26",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "2pm",
+            "6pm",
+            "6am",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Dose",
+            "4mg",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Route",
+            "IV",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Freq",
+            "1-1-1",
+            "10PM",
+            "2pm",
+            "2pm",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Date",
+            "28/2/26",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Doctor's signature",
+            "-",
+            "",
+            "10PM",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| Field | Value | D1 | D2 | D3 | D4 | D5 | D6 | D7 |\n|---|---|---|---|---|---|---|---|---|\n| Allergies (if any) | not known | | | | | | | |\n| Diagnosis | T2DM, AFI | | | | | | | |\n| Weight | 71 kg | | | | | | | |\n| Drug | INJ MEROMAC. | 28/2/26 | 1/3/26 | 9/3/26 | | | | |\n| | | 9am | 6am | 6am | | | | |\n| Dose | 1gm. | | | | | | | |\n| Route | IV | | | | | | | |\n| Freq | 1-1-1 | 1APM | 2pm | 2pm | | | | |\n| Date | 28/2/26 | | | | | | | |\n| Doctor's signature | - | | 10PM | | | | | |\n| Drug | INJ PAN | 28/2/26 | 1/3/26 | 9/3/26 | | | | |\n| | | 6am | 6am | 6am | | | | |\n| Dose | 40mg | | | | | | | |\n| Route | IV | | | | | | | |\n| Freq | 1-0-0 | | | | | | | |\n| Date | 28/2/26 | | | | | | | |\n| Doctor's signature | - | | | | | | | |\n| Drug | INJ MESET | 28/2/26 | 1/3/26 | 9/3/26 | | | | |\n| | | 2pm | 6pm | 6am | | | | |\n| Dose | 4mg | | | | | | | |\n| Route | IV | | | | | | | |\n| Freq | 1-1-1 | 10PM | 2pm | 2pm | | | | |\n| Date | 28/2/26 | | | | | | | |\n| Doctor's signature | - | | 10PM | | | | | |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "43": {
+    "page_number": 43,
+    "heading": "DRUG CHART (1)",
+    "body_markdown": "DRUGS IN ONLY CAPITAL LETTERS & SIGNED BY DOCTOR\n\nAllergies (if any): not known\n\nDiagnosis: PKIA T2DM.\n\nWeight: 71kg\n\nRegular Prescription\n\nDrug: INJ SOMOL\nDose: 19m\nRoute: IV\nFreq: SOS\nDate: 28/2/26\n\nD1: 28/2/26 UM\nD2: 1/3/26 3:30am\nD3: 2/3/26 2am\n\nDrug: INJ HAPPYNERVE PLUS.\nDose: 1amp\nRoute: IV\nFreq: 0-1-0\nDate: 28/2/26\n\nD1: 28/2/26 6pm SDPW\nD2: 1/3/less 2pm\n\nDrug: INJ ACTRAPID.\nDose: 5/5\nRoute: S/C\nFreq: 1-1-1\nDate: 28/2/26\n\nD1: 28/2/26 8pm 10units 2pm SDPW 11pm\nD2: 1/3/26 9:30am 1pm sleep 9pm\nD3: 2/3/26 10Am 12units",
+    "tables": [
+      {
+        "caption": "DRUG CHART (1)",
+        "columns": [
+          "",
+          "Drug",
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "rows": [
+          [
+            "Allergies (if any)",
+            "not known",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Diagnosis",
+            "PKIA T2DM.",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Weight",
+            "71kg",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Drug",
+            "INJ SOMOL",
+            "28/2/26 UM",
+            "1/3/26 3:30am",
+            "2/3/26 2am",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Dose",
+            "19m",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Route",
+            "IV",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Freq",
+            "SOS",
+            "11:30pm",
+            "6:45pm",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Date",
+            "28/2/26",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Doctor's signature",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Drug",
+            "INJ HAPPYNERVE PLUS.",
+            "28/2/26 6pm SDPW",
+            "1/3/26 2pm",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Dose",
+            "1amp",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Route",
+            "IV",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Freq",
+            "0-1-0",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Date",
+            "28/2/26",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Doctor's signature",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Drug",
+            "INJ ACTRAPID.",
+            "28/2/26 8pm 10units",
+            "1/3/26 9:30am 1pm sleep 9pm",
+            "2/3/26 10Am 12units",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Dose",
+            "5/5",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Route",
+            "S/C",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Freq",
+            "1-1-1",
+            "2pm",
+            "2pm",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Date",
+            "28/2/26",
+            "SDPW 11pm",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Doctor's signature",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| | Drug | D1 | D2 | D3 | D4 | D5 | D6 | D7 |\n|---|---|---|---|---|---|---|---|---|\n| Allergies (if any) | not known | | | | | | | |\n| Diagnosis | PKIA T2DM. | | | | | | | |\n| Weight | 71kg | | | | | | | |\n| Drug | INJ SOMOL | 28/2/26 UM | 1/3/26 3:30am | 2/3/26 2am | | | | |\n| Dose | 19m | | | | | | | |\n| Route | IV | | | | | | | |\n| Freq | SOS | 11:30pm | 6:45pm | | | | | |\n| Date | 28/2/26 | | | | | | | |\n| Doctor's signature | | | | | | | | |\n| Drug | INJ HAPPYNERVE PLUS. | 28/2/26 6pm SDPW | 1/3/26 2pm | | | | | |\n| Dose | 1amp | | | | | | | |\n| Route | IV | | | | | | | |\n| Freq | 0-1-0 | | | | | | | |\n| Date | 28/2/26 | | | | | | | |\n| Doctor's signature | | | | | | | | |\n| Drug | INJ ACTRAPID. | 28/2/26 8pm 10units | 1/3/26 9:30am 1pm sleep 9pm | 2/3/26 10Am 12units | | | | |\n| Dose | 5/5 | | | | | | | |\n| Route | S/C | | | | | | | |\n| Freq | 1-1-1 | 2pm | 2pm | | | | | |\n| Date | 28/2/26 | SDPW 11pm | | | | | | |\n| Doctor's signature | | | | | | | | |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "44": {
+    "page_number": 44,
+    "heading": "DRUG CHART (1)",
+    "body_markdown": "DRUGS IN ONLY CAPITAL LETTERS & SIGNED BY DOCTOR\n\nAllergies (if any): Not Known\n\nDiagnosis: DKA, AFI\n\nWeight: 71kg\n\nRegular Prescription\n\nDrug: INJ LANTUS\nDose: 10 U\nRoute: SLC\nFreq: OD.\nDate: 28/2/26\nDoctor's signature: -\n\nD1: 28/2/26 1pm\nD2: 1/3/26 2pm\nD3: 2/3/26 2pm\n\nDrug: TAB DOLO\nDose: 650mg\nRoute: PLO\nFreq: TDS\nDate: 28/2/26\nDoctor's signature: -\n\nD1: 28/2/26 9AM SP/CRU\nD2: 1/3/26 10AM 2pm 9:30pm 10PM\nD3: 2/3/26 10AM 2pm\n\nDrug: INJ SEP Ger\nDose: UA\nRoute: UA\nFreq: TDS\nDate: 28/2/26 / 1/1/26\nDoctor's signature: -\n\nD1: 1/3/26 2pm 10PM\nD2: 2/3/26 9AM 2PM",
+    "tables": [
+      {
+        "caption": "DRUG CHART (1)",
+        "columns": [
+          "",
+          "Drug",
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "rows": [
+          [
+            "Allergies (if any)",
+            "Not Known",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Diagnosis",
+            "DKA, AFI",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Weight",
+            "71kg",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Drug",
+            "INJ LANTUS",
+            "28/2/26 1pm",
+            "1/3/26 2pm",
+            "2/3/26 2pm",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Dose",
+            "10 U",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Route",
+            "SLC",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Freq",
+            "OD.",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Date",
+            "28/2/26",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Doctor's signature",
+            "-",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Drug",
+            "TAB DOLO",
+            "28/2/26 9AM SP/CRU",
+            "1/3/26 10AM 2pm 9:30pm 10PM",
+            "2/3/26 10AM 2pm",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Dose",
+            "650mg",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Route",
+            "PLO",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Freq",
+            "TDS",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Date",
+            "28/2/26",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Doctor's signature",
+            "-",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Drug",
+            "INJ SEP Ger",
+            "1/3/26 2pm 10PM",
+            "2/3/26 9AM 2PM",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Dose",
+            "UA",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Route",
+            "UA",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Freq",
+            "TDS",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Date",
+            "28/2/26 / 1/1/26",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Doctor's signature",
+            "-",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| | Drug | D1 | D2 | D3 | D4 | D5 | D6 | D7 |\n|---|---|---|---|---|---|---|---|---|\n| Allergies (if any) | Not Known | | | | | | | |\n| Diagnosis | DKA, AFI | | | | | | | |\n| Weight | 71kg | | | | | | | |\n| Drug | INJ LANTUS | 28/2/26 1pm | 1/3/26 2pm | 2/3/26 2pm | | | | |\n| Dose | 10 U | | | | | | | |\n| Route | SLC | | | | | | | |\n| Freq | OD. | | | | | | | |\n| Date | 28/2/26 | | | | | | | |\n| Doctor's signature | - | | | | | | | |\n| Drug | TAB DOLO | 28/2/26 9AM SP/CRU | 1/3/26 10AM 2pm 9:30pm 10PM | 2/3/26 10AM 2pm | | | | |\n| Dose | 650mg | | | | | | | |\n| Route | PLO | | | | | | | |\n| Freq | TDS | | | | | | | |\n| Date | 28/2/26 | | | | | | | |\n| Doctor's signature | - | | | | | | | |\n| Drug | INJ SEP Ger | 1/3/26 2pm 10PM | 2/3/26 9AM 2PM | | | | | |\n| Dose | UA | | | | | | | |\n| Route | UA | | | | | | | |\n| Freq | TDS | | | | | | | |\n| Date | 28/2/26 / 1/1/26 | | | | | | | |\n| Doctor's signature | - | | | | | | | |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "45": {
+    "page_number": 45,
+    "heading": "DRUG CHART (2)",
+    "body_markdown": "DRUGS IN ONLY CAPITAL LETTERS & SIGNED BY DOCTOR\n\nWeight: 71 kg\n\nNEBULISATION\n\nDrug & Dosage\n\nDate | Doctor's signature\n\nDrug & Dosage\n\nDate | Doctor's signature\n\nDrug & Dosage\n\nDate | Doctor's signature\n\nONCE ONLY AND PREMEDICATION DRUGS :\n\nDate Time | Drug (Approved Name) | Dose | Route | Min | Hr | Dr.'s Sign. | Given by\n\nINTRAVENOUS FLUIDS AND CONTINUOUS INFUSIONS :\n\nDate Time | IV Fluid Type | Ml/Hr | Stop order\n\n20/12/26\n1 pm\n\nNSLRL @ 150ml/hr\n\norally soft diet",
+    "tables": [
+      {
+        "caption": "NEBULISATION",
+        "columns": [
+          "Drug & Dosage",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| Drug & Dosage | | | | | | |\n|---|---|---|---|---|---|---|\n| | | | | | | |\n| | | | | | | |\n| | | | | | | |\n| | | | | | | |\n| | | | | | | |\n| | | | | | | |"
+      },
+      {
+        "caption": "ONCE ONLY AND PREMEDICATION DRUGS :",
+        "columns": [
+          "Date Time",
+          "Drug (Approved Name)",
+          "Dose",
+          "Route",
+          "Min | Hr",
+          "Dr.'s Sign.",
+          "Given by"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| Date Time | Drug (Approved Name) | Dose | Route | Min | Hr | Dr.'s Sign. | Given by |\n|---|---|---|---|---|---|---|\n| | | | | | | |\n| | | | | | | |\n| | | | | | | |\n| | | | | | | |\n| | | | | | | |"
+      },
+      {
+        "caption": "INTRAVENOUS FLUIDS AND CONTINUOUS INFUSIONS :",
+        "columns": [
+          "Date Time",
+          "IV Fluid Type",
+          "Ml/Hr",
+          "Stop order"
+        ],
+        "rows": [
+          [
+            "20/12/26\n1 pm",
+            "NSLRL @ 150ml/hr",
+            "",
+            ""
+          ],
+          [
+            "",
+            "orally soft diet",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| Date Time | IV Fluid Type | Ml/Hr | Stop order |\n|---|---|---|---|\n| 20/12/26\n1 pm | NSLRL @ 150ml/hr | | |\n| | orally soft diet | | |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "46": {
+    "page_number": 46,
+    "heading": "CASE RECORD / ADMISSION RECORD (1)",
+    "body_markdown": "Informants:\nReferred by: Dr.\n\nChief Complaints :\nc/o Fever\nGeneralized weakness Since 3days\nMyalgia.⊕\n\nHistory of Present Illness :\nPatient on his Regular medication\nGradually c/o Fever, , Myalgia, Generalized weakness\nfor further Rx came to our hospital\n\nPast History / Drug History:\nK/c/o T2DM (on Ayurvedic medication)\nHbA1c - 13.9% (outside report)\n\nAllergic History:\nNot known",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "47": {
+    "page_number": 47,
+    "heading": "CASE RECORD / ADMISSION RECORD (2)",
+    "body_markdown": "Examination: olt Concious, oriented\n\nGeneral Physical: Well Built\n\nPR: 116 b/m BP: 87/50 mm Hg RR: 16 /m SPO2: 99 %\nWt: kg GRBS: 443 mg/dL Temp: 98.3 °F\nPallor ☐ Icterus ☐ clubbing ☐ kolinychia ☐ Lymphadenopathy ☐ Edema ☐\n\nSystemic examination:\nCNS: 1) GCS : M6/V5/E4 6/5/4 /15\n2) Pupils: B/L 2mm\n3) Tone:\n4) Plantar\n5) Power:\n6) Meningeal Signs\n7) DTR:\n8) Involuntary movements:\n\nCVS : S1☑ S2☑ Murmurs ☐ Grade I II III IV Gallop ☐\n\nRS : Efforts : Normal☑ Poor ☐ Increased ☐ Acidotic ☐\nRetractions: Subcostal ☐ Intercostal ☐ Sublotic ☐\nAir entry : B/L Equal☑ Decreased Air entry : Left ☐ Right ☐\nChest sounds: Ronchi☑ Crepts☑ Stridor ☐\n\nPA : Soft☑ Distention ☐ BS ☐ Liver span ______ cms, Spleen span ______ cms, AG ______ cms",
+    "tables": [
+      {
+        "caption": null,
+        "columns": [
+          "PR:",
+          "b/m",
+          "BP:",
+          "mm Hg",
+          "RR:",
+          "/m",
+          "SPO2:",
+          "%"
+        ],
+        "rows": [
+          [
+            "116",
+            "",
+            "87/50",
+            "",
+            "16",
+            "",
+            "99",
+            ""
+          ]
+        ],
+        "markdown": "| PR: | b/m | BP: | mm Hg | RR: | /m | SPO2: | % |\n|---|---|---|---|---|---|---|---|\n| 116 |  | 87/50 |  | 16 |  | 99 |  |"
+      },
+      {
+        "caption": null,
+        "columns": [
+          "Wt:",
+          "kg",
+          "GRBS:",
+          "mg/dL",
+          "Temp:",
+          "°F"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            "443",
+            "",
+            "98.3",
+            ""
+          ]
+        ],
+        "markdown": "| Wt: | kg | GRBS: | mg/dL | Temp: | °F |\n|---|---|---|---|---|---|\n|  |  | 443 |  | 98.3 |  |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "48": {
+    "page_number": 48,
+    "heading": "CASE RECORD / ADMISSION RECORD (3)",
+    "body_markdown": "Examinations:\n\n-\n\nInvestigations:\nCBC, Sr Creatinine, c - 'Echocardi-\nABG, Urine R\n\nDiagnosis(Provisional): ?ARD\nUncontrolled T2DM\n\nFinal Diagnosis:\n- ? synovitis\n- Cholelithiasis w?thout cholecystitis\n\nResident Dr\n\nName\n\nConsultant Signature",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "49": {
+    "page_number": 49,
+    "heading": "CONSULTATION SHEET",
+    "body_markdown": "Known Drug Allergies\n\nNot Known\n\nDate: 27/2/26\n11:30 AM\n\nC/S/LB D1.\n\ncase details reviewed\n\ncase of uncontrolled T2 DM.\nAKI\n\nCC : pain\n\nO/E\nBP - 110/70 mmHg\nPR - 117 bpm\nSpO2 - 94%\nPA - soft\n\nCNS - Conscious, oriented\nCVS - S1 S2 +\nRS - B/L A/E +\n\nAdv:\nUSG abd & pelvis - stat\nRBS 2nd hourly\n→ CBL\n→ S. urea\n→ Urine routine\n} @ 3 PM\n\nS. Na+\n→ Shift to ward by evening",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "50": {
+    "page_number": 50,
+    "heading": "CONSULTATION SHEET",
+    "body_markdown": "Known Drug Allergies: Not known\n\nDate: 27/02/26\n\n2DEcho\n\nSinus tachycardia HR - 149 bpm\nNormal LV systolic function\nNo definite RVMA\nLVEF - 60%\nAR - Trivial, NO AS\nMR - Trivial\nTR - mild\nNo PAH (RVSP - 28 mmHg)\nIVC 12/6 mm normal collapsing\nNo clot/pericardial effusion\n\nDr. Bsouad",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "51": {
+    "page_number": 51,
+    "heading": "CONSULTATION SHEET",
+    "body_markdown": "Known Drug Allergies\nNot known\n\nDate: 29/02/26\n6:00pm\n\nC/S/B Dr.\ncane details reviewed\ngc. status quo\n\nUseq s/o pyelonephritis ..\nBP: 96/60 mmHg\nHR: 116 bpm\nSpO2: 99-1- % O2\n\nCVS: conscious\nRS: S1S2 \nPIS: B/L NVBS \nP/A: soft, diffuse tenderness\n\nA - CT KUB\n- urologist opinion\n- CBL, Sr creat TIM\n- RY as per chart",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "52": {
+    "page_number": 52,
+    "heading": "CONSULTATION SHEET",
+    "body_markdown": "Known Drug Allergies: not known\n\nDate: 23/2/26\n11:40 AM\n\nc/5/8 Dr.\ncase de tails received\nGC: fair\n\nO/E\nBP - 110/70 mmHg\nPR - 114 bpm\nSpO2 - 96%\nPA - soft\n\nCNS - Conscious, oriented\nCVS - S1S2 \nRS - BL AE \n\nAdv:\n- Urologist opinion\n- CBC\n  S. creat / Tlm.\n- Shift to ward\n- Rx as per chart",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "53": {
+    "page_number": 53,
+    "heading": "CONSULTATION SHEET",
+    "body_markdown": "Known Drug Allergies: Not known\n\nDate: 28/2/2026\n11:45 AM\n\nS/B Dr\nThanks for referral\nHistory noted\nReports noted\nCT - KUB (Filmy) noted\n\n-> Reassured\n-> Continue same Treatment",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "54": {
+    "page_number": 54,
+    "heading": "CONSULTATION SHEET",
+    "body_markdown": "Known Drug Allergies\n— NO —\n\nDate 28/2/26\n5:35 pm\n\nc/s/B Dr. C\n\nCase reviewed\n\nCase of AFI, DKA\nUncontrolled T2DM\nB/L Pyelonephritis\nc/o Dryness of mouth\n- febril @ 4pm\n102.2°F\n\nO/E:\nBP - 130/80 mmHg\nHR - 135 bpm\nSpO2 - 91% @ RA\n\nCNS - Conscious, oriented\nCVS - S1 S2 +\nRS - B/L AE +\nP/A - Soft\n\nAdvice:\nCBC\nSr. Creat\n↑ TM\n\n- FC remove stn\n- 8th hrly GBS monitor\n\nGBS - 297",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "55": {
+    "page_number": 55,
+    "heading": "CONSULTATION SHEET",
+    "body_markdown": "Known Drug Allergies\n\nNo\n\nDate:\n\n1/3/22\n11:30 AM\n\nClelby Dr\n- Case reviewed\n- Pt is stable.\n- episode of chills yesterday night.\n- No fever spike c/o\n- Symptomatically Better Now\n\nBP - 110/80 mmHg\nPR - 80 bpm\nSpO2 - 98% @RA\n\nAdil\n- CS T",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "56": {
+    "page_number": 56,
+    "heading": "CONSULTATION SHEET",
+    "body_markdown": "Known Drug Allergies\n— NO —\n\nDate: 07/03/2026\nc/s/B Dr\n\n11:25 AM\nCase reviewed\nCase of AFI, DKA\nUncontrolled T2DM\nB/L Polymephritis\n\nO/E:\nBP: 170/80mmHg\nSPO2: 97%\nHR: 110 b/m\n\nCNS: Conscious oriented\nCVS: S1, S2 ⊕\n\nAdvice:\n→ Ortho opinion\n→ Discharge on Request (Evening)\n→ Diet counselling",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "57": {
+    "page_number": 57,
+    "heading": "CONSULTATION SHEET",
+    "body_markdown": "Known Drug Allergies\n— NO —\n\nDate: 9/3/26\n11:56 AM\n\nc/s/B Dr.\n- Thanks for reference\n- History Noted\n- c/o pain (R) hip region\n\n2/E\n- Tenderness (R)\nRange of movement painful & restricted\nH/O (R) tibia operated 3yrs back\n\nAdv:\n→ X-ray pelvis - B/L hips - AP view\n    x-ray s/o. # united well\n    ? Synovitis\n\nT. Ultracet 1-0-1 x 5 day\nContinue medication [scribbled out] . T. Etoricoxib 90/120/1-0",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "58": {
+    "page_number": 58,
+    "heading": "CONSULTATION SHEET",
+    "body_markdown": "Known Drug Allergies\n\nDate: 2/3/26\n1 pm\n\n- NC\n\nCS/B Dietician\n\nThanks for reference\n\nCase reviewed.\n\nd/o - AF | DKA.\n\nBL pyelonephritis.\nUncontrolled T2DM on Rx\n\nDiet counselling done & diet chart issued\n\nAdv\n- Strict diet modification\n- Allow low GI foods\n- Include fibre rich foods",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "59": {
+    "page_number": 59,
+    "heading": "MONITORING CHART",
+    "body_markdown": "28/11/16\n4pm 102.2°F 135b/m 26b/m 87% 130/70 only\n7pm 98.6°F 120b/m 21b/m 86% 130/80 mmHg\n9pm 98.4°F 110b/m 20b/m 90b/u 120/80 mm\n11pm 102°F 120b/m 21b/m 89% 130/80 mm\n1/3/26\n12AM 98.6°F 110b/m 20b/m 89% 120/80 only\n3AM 98.4°F 112b/m 21b/m 90% 110/70 mmHg\n7AM 98.4°F 110b/m 20b/m 89% 120/80 mmHg\n9AM 97.4°F 100b/m 22b/m 93% 110/70 only\n12pm 97.4°F 98b/m 22b/m 95% 110/60 only\n2pm 97.4°F 100b/m 22b/m 96% 110/70 only\n4pm 98.2°F 100b/m 20b/m 97% 120/80 mmHg\n6:43pm 99.1°F 110b/m 22b/m 98% 130/60 mmHg\n9pm 98.4°F 110b/m 21b/m 96% 130/80 mmHg\n2/3/26\n12pm 98.6°F 111b/m 20b/m 94% 120/80 mmHg\n3AM 103°F 100b/m 21b/m 93% 110/70 mmHg\n7AM 98.6°F 110b/m 20b/m 95% 120/80 mmHg\n10AM 97.6°F 100b/m 20b/m 94% 110/70 mmHg\n12pm 98.2°F 110b/m 20b/m 96% 120/60 mmHg\n2pm 97.4°F 100b/m 20b/m 97% 110/70 mmHg",
+    "tables": [
+      {
+        "caption": "MONITORING CHART",
+        "columns": [
+          "TIME",
+          "Tmpr °F",
+          "HR per min",
+          "RR b/min",
+          "SPO2 %",
+          "BP mm/Hg",
+          "GRBS mg/dl",
+          "O2 min/ltr",
+          "Staff Name & ID"
+        ],
+        "rows": [
+          [
+            "4pm",
+            "102.2°F",
+            "135b/m",
+            "26b/m",
+            "87%",
+            "130/70 only",
+            "",
+            ""
+          ],
+          [
+            "7pm",
+            "98.6°F",
+            "120b/m",
+            "21b/m",
+            "86%",
+            "130/80 mmHg",
+            "",
+            ""
+          ],
+          [
+            "9pm",
+            "98.4°F",
+            "110b/m",
+            "20b/m",
+            "90b/u",
+            "120/80 mm",
+            "",
+            ""
+          ],
+          [
+            "11pm",
+            "102°F",
+            "120b/m",
+            "21b/m",
+            "89%",
+            "130/80 mm",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "1/3/26",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "12AM",
+            "98.6°F",
+            "110b/m",
+            "20b/m",
+            "89%",
+            "120/80 only",
+            "",
+            ""
+          ],
+          [
+            "3AM",
+            "98.4°F",
+            "112b/m",
+            "21b/m",
+            "90%",
+            "110/70 mmHg",
+            "",
+            ""
+          ],
+          [
+            "7AM",
+            "98.4°F",
+            "110b/m",
+            "20b/m",
+            "89%",
+            "120/80 mmHg",
+            "",
+            ""
+          ],
+          [
+            "9AM",
+            "97.4°F",
+            "100b/m",
+            "22b/m",
+            "93%",
+            "110/70 only",
+            "",
+            ""
+          ],
+          [
+            "12pm",
+            "97.4°F",
+            "98b/m",
+            "22b/m",
+            "95%",
+            "110/60 only",
+            "",
+            ""
+          ],
+          [
+            "2pm",
+            "97.4°F",
+            "100b/m",
+            "22b/m",
+            "96%",
+            "110/70 only",
+            "",
+            ""
+          ],
+          [
+            "4pm",
+            "98.2°F",
+            "100b/m",
+            "20b/m",
+            "97%",
+            "120/80 mmHg",
+            "",
+            ""
+          ],
+          [
+            "6:43pm",
+            "99.1°F",
+            "110b/m",
+            "22b/m",
+            "98%",
+            "130/60 mmHg",
+            "",
+            ""
+          ],
+          [
+            "9pm",
+            "98.4°F",
+            "110b/m",
+            "21b/m",
+            "96%",
+            "130/80 mmHg",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "2/3/26",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "12pm",
+            "98.6°F",
+            "111b/m",
+            "20b/m",
+            "94%",
+            "120/80 mmHg",
+            "",
+            ""
+          ],
+          [
+            "3AM",
+            "103°F",
+            "100b/m",
+            "21b/m",
+            "93%",
+            "110/70 mmHg",
+            "",
+            ""
+          ],
+          [
+            "7AM",
+            "98.6°F",
+            "110b/m",
+            "20b/m",
+            "95%",
+            "120/80 mmHg",
+            "",
+            ""
+          ],
+          [
+            "10AM",
+            "97.6°F",
+            "100b/m",
+            "20b/m",
+            "94%",
+            "110/70 mmHg",
+            "",
+            ""
+          ],
+          [
+            "12pm",
+            "98.2°F",
+            "110b/m",
+            "20b/m",
+            "96%",
+            "120/60 mmHg",
+            "",
+            ""
+          ],
+          [
+            "2pm",
+            "97.4°F",
+            "100b/m",
+            "20b/m",
+            "97%",
+            "110/70 mmHg",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| TIME | Tmpr °F | HR per min | RR b/min | SPO2 % | BP mm/Hg | GRBS mg/dl | O2 min/ltr | Staff Name & ID |\n|---|---|---|---|---|---|---|---|---|\n| 4pm | 102.2°F | 135b/m | 26b/m | 87% | 130/70 only |  |  |  |\n| 7pm | 98.6°F | 120b/m | 21b/m | 86% | 130/80 mmHg |  |  |  |\n| 9pm | 98.4°F | 110b/m | 20b/m | 90b/u | 120/80 mm |  |  |  |\n| 11pm | 102°F | 120b/m | 21b/m | 89% | 130/80 mm |  |  |  |\n|  |  |  | 1/3/26 |  |  |  |  |  |\n| 12AM | 98.6°F | 110b/m | 20b/m | 89% | 120/80 only |  |  |  |\n| 3AM | 98.4°F | 112b/m | 21b/m | 90% | 110/70 mmHg |  |  |  |\n| 7AM | 98.4°F | 110b/m | 20b/m | 89% | 120/80 mmHg |  |  |  |\n| 9AM | 97.4°F | 100b/m | 22b/m | 93% | 110/70 only |  |  |  |\n| 12pm | 97.4°F | 98b/m | 22b/m | 95% | 110/60 only |  |  |  |\n| 2pm | 97.4°F | 100b/m | 22b/m | 96% | 110/70 only |  |  |  |\n| 4pm | 98.2°F | 100b/m | 20b/m | 97% | 120/80 mmHg |  |  |  |\n| 6:43pm | 99.1°F | 110b/m | 22b/m | 98% | 130/60 mmHg |  |  |  |\n| 9pm | 98.4°F | 110b/m | 21b/m | 96% | 130/80 mmHg |  |  |  |\n|  |  |  | 2/3/26 |  |  |  |  |  |\n| 12pm | 98.6°F | 111b/m | 20b/m | 94% | 120/80 mmHg |  |  |  |\n| 3AM | 103°F | 100b/m | 21b/m | 93% | 110/70 mmHg |  |  |  |\n| 7AM | 98.6°F | 110b/m | 20b/m | 95% | 120/80 mmHg |  |  |  |\n| 10AM | 97.6°F | 100b/m | 20b/m | 94% | 110/70 mmHg |  |  |  |\n| 12pm | 98.2°F | 110b/m | 20b/m | 96% | 120/60 mmHg |  |  |  |\n| 2pm | 97.4°F | 100b/m | 20b/m | 97% | 110/70 mmHg |  |  |  |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "60": {
+    "page_number": 60,
+    "heading": "GRAPHIC(TPR)CHART",
+    "body_markdown": "DATE\n28/2/26 1/3/26 2/3/26\nNO. OF DAYS\nD1 D2 D3\nDAYS POST OP\nTIME\n4 6:07 6:26 9:26 10\nPULSE TEMP\nTemp\nHR\nRESP\nRR\nDATE\n28/2/26 1/3/26 2/3/26\nURINE\nPlc selfu selfoo\nBATH\ncru glun glun\nWEIGHT\n- 76\nDIET\n@\n@\n@\nSIGNATURE",
+    "tables": [
+      {
+        "caption": null,
+        "columns": [
+          "",
+          "28/2/26",
+          "1/3/26",
+          "2/3/26"
+        ],
+        "rows": [
+          [
+            "DATE",
+            "28/2/26",
+            "1/3/26",
+            "2/3/26"
+          ],
+          [
+            "NO. OF DAYS",
+            "D1",
+            "D2",
+            "D3"
+          ],
+          [
+            "DAYS POST OP",
+            "",
+            "",
+            ""
+          ],
+          [
+            "TIME",
+            "4 6:07 6:26 9:26 10",
+            "",
+            ""
+          ],
+          [
+            "URINE",
+            "Plc",
+            "selfu",
+            "selfoo"
+          ],
+          [
+            "BATH",
+            "cru",
+            "glun",
+            "glun"
+          ],
+          [
+            "WEIGHT",
+            "-",
+            "",
+            "76"
+          ],
+          [
+            "DIET",
+            "@",
+            "@",
+            "@"
+          ]
+        ],
+        "markdown": "| | 28/2/26 | 1/3/26 | 2/3/26 |\n|---|---|---|---|\n| DATE | 28/2/26 | 1/3/26 | 2/3/26 |\n| NO. OF DAYS | D1 | D2 | D3 |\n| DAYS POST OP | | | |\n| TIME | 4 6:07 6:26 9:26 10 | | |\n| URINE | Plc | selfu | selfoo |\n| BATH | cru | glun | glun |\n| WEIGHT | - | | 76 |\n| DIET | @ | @ | @ |"
+      }
+    ],
+    "images": [
+      {
+        "bbox_xyxy": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "kind": "chart",
+        "description": "A graphic TPR (Temperature, Pulse, Respiration) chart with plotted vital signs including temperature in blue, heart rate in red, and respiratory rate in blue across three days (28/2/26, 1/3/26, 2/3/26). The chart shows grid lines with temperature scales in both Celsius and Fahrenheit, pulse rate from 40-210, and respiratory rate from 10-60."
+      }
+    ],
+    "extraction_error": null
+  },
+  "61": {
+    "page_number": 61,
+    "heading": "INTAKE/OUTPUT CHART",
+    "body_markdown": "28/6/14\n4pm IVF NS 150ml\n5pm 150ml\n6pm 150ml\n7pm 150ml\n8pm 150ml\n9pm 150ml\n10pm — Hot food 200ml\n11pm\n12am\n1am\n2am H2O 50ml\n3am\n4am\n5am\n6am H2O 100ml\n7am F/C removed\n8pm\nIntake - 1350ml\nOutput - 1325ml\n(acy)",
+    "tables": [
+      {
+        "caption": "INTAKE/OUTPUT CHART",
+        "columns": [
+          "TIME",
+          "Parenteral",
+          "Quantity",
+          "Oral/RT",
+          "Quantity",
+          "Urine",
+          "Drainage",
+          "Vomitus / Bowels",
+          "Ryle's Tube Aspiration"
+        ],
+        "rows": [
+          [
+            "28/6/14",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4pm",
+            "IVF NS",
+            "150ml",
+            "H2O",
+            "1000ml",
+            "1000ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "5pm",
+            "",
+            "150ml",
+            "",
+            "",
+            "1000ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "6pm",
+            "",
+            "150ml",
+            "",
+            "",
+            "700ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "7pm",
+            "",
+            "150ml",
+            "",
+            "",
+            "1000ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "8pm",
+            "",
+            "150ml",
+            "",
+            "",
+            "700ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "9pm",
+            "",
+            "150ml",
+            "",
+            "",
+            "800ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "10pm",
+            "",
+            "—",
+            "Hot food",
+            "200ml",
+            "1000ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "11pm",
+            "",
+            "",
+            "",
+            "",
+            "900ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "12am",
+            "",
+            "",
+            "",
+            "",
+            "800ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "1am",
+            "",
+            "",
+            "",
+            "",
+            "900ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2am",
+            "",
+            "",
+            "H2O",
+            "50ml",
+            "1000ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3am",
+            "",
+            "",
+            "",
+            "",
+            "900ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4am",
+            "",
+            "",
+            "",
+            "",
+            "800ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "5am",
+            "",
+            "",
+            "",
+            "",
+            "900ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "6am",
+            "",
+            "",
+            "H2O",
+            "100ml",
+            "800ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "7am",
+            "",
+            "",
+            "",
+            "",
+            "F/C removed",
+            "",
+            "",
+            ""
+          ],
+          [
+            "8pm",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Intake - 1350ml",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Output - 1325ml",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "(acy)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| TIME | Parenteral | Quantity | Oral/RT | Quantity | Urine | Drainage | Vomitus / Bowels | Ryle's Tube Aspiration |\n|---|---|---|---|---|---|---|---|---|\n| 28/6/14 | | | | | | | | |\n| 4pm | IVF NS | 150ml | H2O | 1000ml | 1000ml | | | |\n| 5pm | | 150ml | | | 1000ml | | | |\n| 6pm | | 150ml | | | 700ml | | | |\n| 7pm | | 150ml | | | 1000ml | | | |\n| 8pm | | 150ml | | | 700ml | | | |\n| 9pm | | 150ml | | | 800ml | | | |\n| 10pm | | — | Hot food | 200ml | 1000ml | | | |\n| 11pm | | | | | 900ml | | | |\n| 12am | | | | | 800ml | | | |\n| 1am | | | | | 900ml | | | |\n| 2am | | | H2O | 50ml | 1000ml | | | |\n| 3am | | | | | 900ml | | | |\n| 4am | | | | | 800ml | | | |\n| 5am | | | | | 900ml | | | |\n| 6am | | | H2O | 100ml | 800ml | | | |\n| 7am | | | | | F/C removed | | | |\n| 8pm | | | | | | | | |\n| Intake - 1350ml | | | | | | | | |\n| Output - 1325ml | | | | | | | | |\n| (acy) | | | | | | | | |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "62": {
+    "page_number": 62,
+    "heading": "INTAKE/OUTPUT CHART",
+    "body_markdown": "1/3/26\n9pm H₂O 200ml 150ml\n10 AM\n11 AM\n1 pm 300ml\n1 pm H₂O 100ml\n2 pm\n3 pm H₂O 150ml 200ml\n4 pm\n5 pm\n6 pm Inj 100ml H₂O 50ml 200ml\n7 pm\n8 pm\n9 pm\n10 pm\n11 pm H₂O 100ml intake - 750ml\n8/3/26\n12 AM 200ml output- 1250ml\n1 AM\n2 AM\n3 AM\n4 AM H₂O 50ml\n5 AM\n6 AM 200ml\n7 AM\n8 AM",
+    "tables": [
+      {
+        "caption": "INTAKE/OUTPUT CHART",
+        "columns": [
+          "TIME",
+          "Parenteral",
+          "Qunatity",
+          "Oral/RT",
+          "Quantity",
+          "Drainage",
+          "Vomitus / Bowels",
+          "Ryle's Tube Aspiration"
+        ],
+        "rows": [
+          [
+            "1/3/26",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "9pm",
+            "",
+            "",
+            "H₂O",
+            "200ml",
+            "150ml",
+            "",
+            ""
+          ],
+          [
+            "10 AM",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "11 AM",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "1 pm",
+            "",
+            "",
+            "",
+            "",
+            "300ml",
+            "",
+            ""
+          ],
+          [
+            "1 pm",
+            "",
+            "",
+            "H₂O",
+            "100ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2 pm",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3 pm",
+            "",
+            "",
+            "H₂O",
+            "150ml",
+            "200ml",
+            "",
+            ""
+          ],
+          [
+            "4 pm",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "5 pm",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "6 pm",
+            "Inj",
+            "100ml",
+            "H₂O",
+            "50ml",
+            "200ml",
+            "",
+            ""
+          ],
+          [
+            "7 pm",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "8 pm",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "9 pm",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "10 pm",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "11 pm",
+            "",
+            "",
+            "H₂O",
+            "100ml",
+            "",
+            "intake - 750ml",
+            ""
+          ],
+          [
+            "8/3/26",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "12 AM",
+            "",
+            "",
+            "",
+            "",
+            "200ml",
+            "output- 1250ml",
+            ""
+          ],
+          [
+            "1 AM",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2 AM",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "(qu)"
+          ],
+          [
+            "3 AM",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4 AM",
+            "",
+            "",
+            "H₂O",
+            "50ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "5 AM",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "6 AM",
+            "",
+            "",
+            "",
+            "",
+            "200ml",
+            "",
+            ""
+          ],
+          [
+            "7 AM",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "8 AM",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| TIME | Parenteral | Qunatity | Oral/RT | Quantity | Drainage | Vomitus / Bowels | Ryle's Tube Aspiration |\n|---|---|---|---|---|---|---|---|\n| 1/3/26 | | | | | | | |\n| 9pm | | | H₂O | 200ml | 150ml | | |\n| 10 AM | | | | | | | |\n| 11 AM | | | | | | | |\n| 1 pm | | | | | 300ml | | |\n| 1 pm | | | H₂O | 100ml | | | |\n| 2 pm | | | | | | | |\n| 3 pm | | | H₂O | 150ml | 200ml | | |\n| 4 pm | | | | | | | |\n| 5 pm | | | | | | | |\n| 6 pm | Inj | 100ml | H₂O | 50ml | 200ml | | |\n| 7 pm | | | | | | | |\n| 8 pm | | | | | | | |\n| 9 pm | | | | | | | |\n| 10 pm | | | | | | | |\n| 11 pm | | | H₂O | 100ml | | intake - 750ml | |\n| 8/3/26 | | | | | | | |\n| 12 AM | | | | | 200ml | output- 1250ml | |\n| 1 AM | | | | | | | |\n| 2 AM | | | | | | | (qu) |\n| 3 AM | | | | | | | |\n| 4 AM | | | H₂O | 50ml | | | |\n| 5 AM | | | | | | | |\n| 6 AM | | | | | 200ml | | |\n| 7 AM | | | | | | | |\n| 8 AM | | | | | | | |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "63": {
+    "page_number": 63,
+    "heading": "INTAKE/OUTPUT CHART",
+    "body_markdown": "2/3/26\n\n9 am: H₂O 150ml\n10 am: 200ml\n11 am\n12 pm: H₂O 50ml\n1 pm: 250ml\n2 pm: H₂O 200ml\n3 pm",
+    "tables": [
+      {
+        "caption": "INTAKE/OUTPUT CHART",
+        "columns": [
+          "TIME",
+          "Parenteral",
+          "Quantity",
+          "Oral/RT",
+          "Quantity",
+          "Urine",
+          "Drainage",
+          "Vomitus / Bowels",
+          "Ryle's Tube Aspiration"
+        ],
+        "rows": [
+          [
+            "9 am",
+            "",
+            "",
+            "H₂O",
+            "150ml",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "10 am",
+            "",
+            "",
+            "",
+            "",
+            "200ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "11 am",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "12 pm",
+            "",
+            "",
+            "H₂O",
+            "50ml",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "1 pm",
+            "",
+            "",
+            "",
+            "",
+            "250ml",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2 pm",
+            "",
+            "",
+            "H₂O",
+            "200ml",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3 pm",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "markdown": "| TIME | Parenteral | Quantity | Oral/RT | Quantity | Urine | Drainage | Vomitus / Bowels | Ryle's Tube Aspiration |\n|---|---|---|---|---|---|---|---|---|\n| 9 am | | | H₂O | 150ml | | | | |\n| 10 am | | | | | 200ml | | | |\n| 11 am | | | | | | | | |\n| 12 pm | | | H₂O | 50ml | | | | |\n| 1 pm | | | | | 250ml | | | |\n| 2 pm | | | H₂O | 200ml | | | | |\n| 3 pm | | | | | | | | |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "64": {
+    "page_number": 64,
+    "heading": "NURSING DOCUMENTATION",
+    "body_markdown": "(From......8pm......to......8AM......)\nDate: 06/2/26\n\n8pm Patient received from casualty to HDU\n->Patient vital signs connected.\n->Patient Hand over taken from casualty staff to HDU staff.\n8:30 pm ->Patient Side Rounds done\n-> Patient Concious and oriented.\n->Patient IV cannula present.\n-> Patient orally soft diet present.\n-> Patient self voided present.\n-> Patient IVF NS/RL @ 150ml/hr\nif GRBS is less than 200 mg/dl DNS 150ml/hr\n-> Patient hourly GRBS present.\n-> Patient vital signs monitored\nTemp :- 98°F\nBP :- 100/60 mmHg\nHR :- 99 bt/min\nRR :- 26 br/min\nSpO2 :- 98%\n12 am Patient had hypotension informed to <UNREADABLE> and advise\nIVF NS 200ml bolus given as per advice",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "65": {
+    "page_number": 65,
+    "heading": "NURSING DOCUMENTATION",
+    "body_markdown": "(From 8 PM to 8 AM)\nDate: 26/2/26\n\n-> patient had a chills informed to and.\n\nadvice Inj- tramadol 2ml + 3 ml NS = 5ml . 3ml IV & 2ml in 500ml NS as per advice given.\n\n-> Patient had a sudden desaturation\n\n-> Patient O2 mask connected.\n\n@10 pm Patient IV cannulization done\n\n-> Patient All IV medication given.\n\n-> Patient Inj - Human Actrapid. 2ml IV on flow.\n\n-> Patient hourly GRBS checked and informed to\n\n11 pm -> Patient had a hypotension informed to\n\nas advice. 500ml bolus as per advice given\n\n@1 pm -> Patient vital signs monitored and recorded.\n\n@2 pm in advice Foley's catheterization as per advice as per advice done.\n\n@4 AM Patient Intake output done.",
+    "tables": [
+      {
+        "caption": "NURSING DOCUMENTATION",
+        "columns": [
+          "Time",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "",
+            "-> patient had a chills informed to and. advice Inj- tramadol 2ml + 3 ml NS = 5ml . 3ml IV & 2ml in 500ml NS as per advice given."
+          ],
+          [
+            "",
+            "-> Patient had a sudden desaturation"
+          ],
+          [
+            "",
+            "-> Patient O2 mask connected."
+          ],
+          [
+            "@10 pm",
+            "Patient IV cannulization done"
+          ],
+          [
+            "",
+            "-> Patient All IV medication given."
+          ],
+          [
+            "",
+            "-> Patient Inj - Human Actrapid. 2ml IV on flow."
+          ],
+          [
+            "",
+            "-> Patient hourly GRBS checked and informed to"
+          ],
+          [
+            "11 pm",
+            "-> Patient had a hypotension informed to as advice. 500ml bolus as per advice given"
+          ],
+          [
+            "@1 pm",
+            "-> Patient vital signs monitored and recorded."
+          ],
+          [
+            "@2 pm",
+            "in advice Foley's catheterization as per advice as per advice done."
+          ],
+          [
+            "@4 AM",
+            "Patient Intake output done."
+          ]
+        ],
+        "markdown": "| Time | Notes |\n|---|---|\n|  | -> patient had a chills informed to and. advice Inj- tramadol 2ml + 3 ml NS = 5ml . 3ml IV & 2ml in 500ml NS as per advice given. |\n|  | -> Patient had a sudden desaturation |\n|  | -> Patient O2 mask connected. |\n| @10 pm | Patient IV cannulization done |\n|  | -> Patient All IV medication given. |\n|  | -> Patient Inj - Human Actrapid. 2ml IV on flow. |\n|  | -> Patient hourly GRBS checked and informed to |\n| 11 pm | -> Patient had a hypotension informed to as advice. 500ml bolus as per advice given |\n| @1 pm | -> Patient vital signs monitored and recorded. |\n| @2 pm | in advice Foley's catheterization as per advice as per advice done. |\n| @4 AM | Patient Intake output done. |"
+      }
+    ],
+    "images": [],
+    "extraction_error": null
+  },
+  "66": {
+    "page_number": 66,
+    "heading": "NURSING DOCUMENTATION",
+    "body_markdown": "(From......2pm.......to...8AM.......)\nDate: 26/2/26\n\n@5AM Patient Bed making done, Bed bath given, comfortable position given.\n\n@6AM Patient IV medication Inj- PAN 40mg Inj- Emeset 4mg given as per drug chart\n\n@7AM Patient hourly GRBS done\n-> <UNREADABLE>\n-> advice Inj- Sodabycarbonate 25 ml in NS 2 cycles as per advice given.\n\n@8AM Patient Hand over given to morning duty staff.",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "67": {
+    "page_number": 67,
+    "heading": "NURSING DOCUMENTATION",
+    "body_markdown": "(From......8Am......to......2pm.)\nDate: 27/2/26\n\n8:30 AM\n-> patient charge handover taken from night duty staff to morning duty staff\n-> patient side rounds done\n-> patient ID Band is present\n-> patient IV cannula present both hand cannula 20G cannula left hand 18G cannula RT hand\n-> patient general assessment done\n-> patient F/C present 16 number\n-> patient vital sign checked & record\nBP - 108/64 mmHg\nSPO₂ - 96%\nHR - 114 b/m\nRR - 28 b/m\n-> patient I/O monitor\n-> patient comfortable position\n-> patient seen by Dr.\nsig Adv PO\n-> by (name unreadable) sle.\n-> patient only soft diet\n-> patient IVF fluids 100ml per hour ongoing",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "68": {
+    "page_number": 68,
+    "heading": "NURSING DOCUMENTATION",
+    "body_markdown": "(From 8am to 2pm)\nDate: 27/2/20\n\n11am => patient seen\nsample sent Adv'd\n=> CBC,\n@ Sr. Creatinine\n@ Sr. Na+\n@ urine routine\n@ USG Abdominal pelvis\n\n=> plan shift to ward.\n=> patient vitals stable, afebrile and oriented\n\n12pm => patient URBS is cleared and removed 30g Dysport\n\n1pm => Dr\n\n2pm => patient Echo reported.\npatient charge hand over given to Monitor duty\nStaff to Emergency duty\nStaff",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "69": {
+    "page_number": 69,
+    "heading": "NURSING DOCUMENTATION",
+    "body_markdown": "(From 2pm to 8pm)\nDate: 27/12/2020\n\n2pm → Patient hand over taken from Morning duty staff Nurse\n→ Patient General Nursing Assesment done & Recorded.\n→ Vitals checked & Recorded\nHR - 142bpm Bp - 120/65mmHg\nRR - 28brthm T - 98°F\nSpO2 - 98% on 2L O2 NP.\n→ Patient Conscious & Oriented.\n→ Patient's both hand side IV Canula present IVF 100ml/hr NS on flow.\n2:30pm → Patient's T - 102°F Informed to Dr. sign &\nInj PCT 1gm, Iv, given.\n3:55pm → USG Abdomen & Pelvis done by Doctor Report Awaited\n3pm Urine Routine & CBC, Sr.Creatinine and Sr. Sodium Send to Lab Report Awaited\n3:10pm → Dr. Advised to send Blood and Urine Culture, due to Fever Spike.\n4:40pm CBC, Sodium, Sr.Creatinine Report Informed to Dr",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  },
+  "70": {
+    "page_number": 70,
+    "heading": "NURSING DOCUMENTATION",
+    "body_markdown": "(From......2pm.......to.....8pm.......)\nDate: 27/2/2026\n\n4:40pm -> Bld C/s and Urin c/s Send to lab Report due\n\n6pm -> Dr. Sir Rounds\nDone & Advised\n* CT KUB\n* Urologist opinion\n* CBC Sr. creatine T/m\n* Rx as per chart.\n\n7pm -> GRBS checked & Recorded\nInformed to Dr Shiv sir\n\nLIE 6pm -> Inj meromac 1gm (ATD)\nIV gino as per chart.\n\n-> CT KUB. Bill paid.\nCT Scan done.\n\n-> Patient had on gino to Night duty staff Nurs",
+    "tables": [],
+    "images": [],
+    "extraction_error": null
+  }
+}
